@@ -1,0 +1,203 @@
+
+\begin{titlepage}
+\thispagestyle{empty}
+
+% Fond pleine page via tikz overlay — tout reste sur une seule page
+\begin{tikzpicture}[remember picture, overlay]
+
+  % ── Fond blanc général ──────────────────────────────────
+  \fill[ENIADWhite]
+    (current page.south west) rectangle (current page.north east);
+
+  % ── Bandeau supérieur bleu marine (4 cm) ────────────────
+  \fill[ENIADWhite]
+    (current page.north west)
+    rectangle ([yshift=-4cm] current page.north east);
+
+  % ── Bande orange fine sous le bandeau ───────────────────
+  \fill[ENIADOrange]
+    ([yshift=-4cm]   current page.north west)
+    rectangle ([yshift=-4.4cm] current page.north east);
+
+  % ── Barre verticale orange gauche ───────────────────────
+  \fill[ENIADOrange]
+    ([xshift=1.5cm] current page.south west)
+    rectangle ([xshift=1.85cm, yshift=-4.4cm] current page.north west);
+
+  % ── Triangles décoratifs bas-droite ─────────────────────
+  \fill[ENIADNavy!85]
+    (current page.south east)
+    -- ([xshift=-8cm]   current page.south east)
+    -- ([yshift=8cm]    current page.south east)
+    -- cycle;
+
+  \fill[ENIADOrange!75]
+    (current page.south east)
+    -- ([xshift=-4.5cm] current page.south east)
+    -- ([yshift=4.5cm]  current page.south east)
+    -- cycle;
+
+  % ── Points décoratifs style IA ──────────────────────────
+  \foreach \xi in {1,...,9}{
+    \foreach \yi in {1,...,4}{
+      \fill[ENIADWhite, opacity=0.12]
+        ([xshift=\xi*0.65cm - 0.3cm, yshift=-\yi*0.6cm + 0.5cm]
+         current page.north east)
+        circle (1.6pt);
+    }
+  }
+
+  % ── Bandeau inférieur bleu marine (2.4 cm) ──────────────
+  \fill[ENIADNavy]
+    (current page.south west)
+    rectangle ([yshift=2.4cm] current page.south east);
+
+  % ── Texte année dans le pied ────────────────────────────
+  \node[text=ENIADWhite, font=\small\bfseries, anchor=center]
+    at ([yshift=1.2cm] current page.south)
+    {Année Universitaire \pfaAcademicYear};
+
+  % ════════════════════════════════════════════════════════
+  %  BLOC LOGOS (dans le bandeau haut)
+  % ════════════════════════════════════════════════════════
+
+  % Logo UMP — côté gauche dans le bandeau
+  \node[anchor=west, inner sep=0pt]
+    at ([xshift=2.2cm, yshift=-2cm] current page.north west)
+    {\logoOrBox{\pfaLogoUMP}{4.7cm}{Logo\\ Univ. Mohamed\\ Premier}};
+
+  % Logo ENIAD — côté droit dans le bandeau
+  \node[anchor=east, inner sep=0pt]
+    at ([xshift=-2cm, yshift=-2cm] current page.north east)
+    {\logoOrBox{\pfaLogoENIAD}{4.7cm}{Logo\\ ENIAD\\ Berkane}};
+
+  % ════════════════════════════════════════════════════════
+  %  MENTION OFFICIELLE DIPLOME
+  % ════════════════════════════════════════════════════════
+  \node[
+      anchor=north,
+      draw=ENIADOrange,
+      line width=1.5pt,
+      fill=ENIADWhite,
+      rounded corners=6pt,
+      inner xsep=18pt,
+      inner ysep=8pt,
+      text width=15cm,
+      align=center
+  ]
+  at ([yshift=-4.5cm] current page.north)
+  {%
+  {\color{ENIADNavy}\normalsize\bfseries
+  Université Mohamed Premier, Oujda, Maroc}\\[2pt]
+
+  {\color{ENIADNavy}\normalsize\bfseries
+  École Nationale de l'Intelligence Artificielle et du Digital, Berkane}\\[4pt]
+
+  {\color{ENIADBlue}\large\bfseries
+  PROJET DE FIN D'ANNÉE}\\[2pt]
+
+  {\color{ENIADGray}\small\itshape
+  Cycle Ingénieur}\\[2pt]
+  };
+
+  % ════════════════════════════════════════════════════════
+  %  FILIÈRE
+  % ════════════════════════════════════════════════════════
+  \node[
+    anchor=north,
+    fill=ENIADOrange,
+    text=ENIADWhite,
+    font=\bfseries\normalsize,
+    minimum width=12cm,
+    minimum height=0.7cm,
+    rounded corners=3pt
+  ]
+  at ([yshift=-8.5cm] current page.north)
+  {Filière : \pfaSpeciality};
+
+  % ════════════════════════════════════════════════════════
+  %  SEPARATEURS ET TITRE DU PROJET
+  % ════════════════════════════════════════════════════════
+
+  % Trait sup
+  \draw[ENIADOrange, line width=1.2pt]
+    ([xshift=3.5cm, yshift=-9.5cm]  current page.north west)
+    -- ([xshift=-3.5cm, yshift=-9.5cm]  current page.north east);
+
+  % Titre projet
+  \node[
+    anchor=north,
+    text width=15cm,
+    align=center,
+    font=\fontsize{18}{22}\selectfont\bfseries,
+    text=ENIADNavy
+  ]
+  at ([yshift=-10.0cm] current page.north)
+  {\pfaProjectTitle};
+
+  % Trait inf
+  \draw[ENIADOrange, line width=1.2pt]
+    ([xshift=3.5cm,  yshift=-12.2cm] current page.north west)
+    -- ([xshift=-3.5cm, yshift=-12.2cm] current page.north east);
+
+  % ════════════════════════════════════════════════════════
+  %  BLOC INFORMATIONS ÉTUDIANT
+  % ════════════════════════════════════════════════════════
+  \node[
+    anchor=north,
+    draw=ENIADBlue,
+    line width=1pt,
+    rounded corners=7pt,
+    fill=ENIADLightBlue!15,
+    inner sep=8pt,
+    text width=13.5cm
+]
+at ([yshift=-12.5cm] current page.north)
+{%
+    % Nom étudiant
+    \begin{center}
+        {\color{ENIADGray}\footnotesize\bfseries RÉALISÉ PAR}\\[2pt]
+        {\color{ENIADNavy}\large\bfseries
+        \begin{tabular}{c}
+        \pfaProjectAuthors
+        \end{tabular}}
+    \end{center}
+
+    \textcolor{ENIADBlue!25}{\rule{\linewidth}{0.4pt}}
+
+    % Organisme + Période + Soutenance
+    \begin{center}
+        \renewcommand{\arraystretch}{1.2}
+        \begin{tabular}{%
+            @{}%
+            >{\color{ENIADGray}\small\bfseries}l%
+            @{\enspace:\enspace}%
+            >{\color{ENIADDark}\small}l%
+            @{}}
+            Soutenu le & \pfaDefenseDate \\
+        \end{tabular}
+    \end{center}
+};
+
+  % ════════════════════════════════════════════════════════
+  %  TABLEAU DU JURY
+  % ════════════════════════════════════════════════════════
+  \node[
+    anchor=north,
+    text width=14cm
+  ]
+  at ([yshift=-18.5cm] current page.north)
+  {%
+      \begin{center}
+      {\color{ENIADNavy}\large\bfseries JURY DE SOUTENANCE}\\[4pt]
+      \renewcommand{\arraystretch}{1.1}
+      \begin{tabular}{>{\bfseries\color{ENIADDark}\footnotesize}p{6.5cm} >{\color{ENIADGray}\footnotesize}p{5.0cm} >{\color{ENIADGray}\footnotesize}p{1.8cm}}
+          \mbox{\pfaAcademicSupervisor} & Président du Jury/Encadrant académique & ENIAD \\
+          \mbox{Pr. BOUTAHER Mohamed Khalifa} & Examinateur & ENIAD \\
+      \end{tabular}
+      \end{center}
+  };
+
+\end{tikzpicture}%
+\end{titlepage}
+\clearpage

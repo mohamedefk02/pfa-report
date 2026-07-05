@@ -1,0 +1,390 @@
+% ============================================================
+%  CHAPITRE 2
+% ============================================================
+
+\chapter{Conception et modélisation du système}
+
+Avant de procéder à l'implémentation de la plateforme Trustify, il est indispensable de définir une conception claire et structurée permettant de répondre aux besoins identifiés. Cette étape consiste à modéliser le système, à définir son architecture ainsi qu'à préciser les exigences fonctionnelles et non fonctionnelles afin de garantir une solution performante, sécurisée et évolutive.
+
+Ce chapitre présente la conception et la modélisation de la plateforme Trustify. La section \ref{sec:spec-fonct} décrit les spécifications fonctionnelles, la section \ref{sec:spec-non-fonct} les exigences de qualité, la section \ref{sec:uml} les diagrammes UML, la section \ref{sec:archi} l'architecture globale et les choix technologiques, tandis que la section \ref{sec:gestion-projet} expose la méthodologie de gestion de projet adoptée.
+
+\section{Spécifications fonctionnelles}
+\label{sec:spec-fonct}
+
+Les spécifications fonctionnelles décrivent les différentes fonctionnalités que la plateforme Trustify doit offrir afin de répondre aux besoins des utilisateurs. Elles définissent les services proposés par le système ainsi que les principales interactions entre les utilisateurs et la plateforme.
+
+\subsection{Gestion des utilisateurs}
+
+La plateforme doit permettre aux utilisateurs de s'authentifier de manière sécurisée à l'aide de leur compte GitHub. Une fois connectés, ils peuvent accéder à leur espace personnel, consulter l'historique de leurs analyses et gérer les rapports générés. Le système doit également assurer la protection des données personnelles ainsi que des informations d'authentification.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Authentification via GitHub App Auth.
+  \item Gestion de la session utilisateur.
+  \item Consultation de l'historique des analyses.
+  \item Accès aux rapports générés.
+  \item Interaction avec un assistant intelligent permettant d'interroger les rapports d'audit sélectionnés.
+  \item Déconnexion sécurisée.
+\end{itemize}
+
+\subsection{Analyse des dépôts GitHub}
+
+Cette fonctionnalité constitue le cœur de la plateforme. Elle permet à l'utilisateur de sélectionner un dépôt GitHub, qu'il soit public ou privé, afin de lancer une analyse technique automatisée. Après autorisation de l'utilisateur, la plateforme récupère le dépôt, exécute les différentes analyses prévues et stocke les résultats obtenus.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Sélection d'un dépôt GitHub public ou privé.
+  \item Clonage sécurisé du dépôt.
+  \item Analyse automatique de la qualité du code.
+  \item Analyse des vulnérabilités de sécurité.
+  \item Collecte des métriques et des résultats d'analyse.
+\end{itemize}
+
+\subsection{Analyse de la qualité du code}
+
+La plateforme permet d'effectuer une analyse automatique de la qualité du code source des dépôts GitHub. Cette analyse repose sur des outils spécialisés permettant d'évaluer différents indicateurs de qualité, tels que la complexité du code, la duplication, la dette technique, les mauvaises pratiques de développement ainsi que les anomalies potentielles.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Analyse statique du code source.
+  \item Évaluation de la complexité du code.
+  \item Détection de la duplication de code.
+  \item Identification des bugs et de la dette technique.
+  \item Production d'indicateurs de qualité.
+\end{itemize}
+
+\subsection{Analyse de la sécurité}
+
+En complément de l'analyse de la qualité, la plateforme réalise une évaluation de la sécurité des projets logiciels. Cette étape consiste à identifier les vulnérabilités susceptibles de compromettre la fiabilité ou la sécurité de l'application.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Détection des vulnérabilités de sécurité.
+  \item Analyse des dépendances utilisées par le projet.
+  \item Identification des risques.
+  \item Génération d'indicateurs liés à la sécurité.
+  \item Intégration des résultats dans le rapport d'audit.
+\end{itemize}
+
+\subsection{Génération et consultation des rapports}
+
+À l'issue des analyses, la plateforme génère automatiquement un rapport d'audit technique regroupant l'ensemble des résultats obtenus. Les rapports sont enregistrés afin de pouvoir être consultés ultérieurement par l'utilisateur.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Génération automatique d'un rapport d'audit.
+  \item Présentation structurée des résultats.
+  \item Consultation des rapports depuis l'interface web.
+  \item Conservation de l'historique des rapports générés.
+\end{itemize}
+
+\subsection{Assistant intelligent basé sur le système RAG}
+
+Afin de faciliter l'exploitation des résultats d'audit, la plateforme intègre un assistant intelligent reposant sur un système de Retrieval-Augmented Generation (RAG). Cette fonctionnalité permet aux utilisateurs d'interagir avec les rapports générés en langage naturel.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Sélection d'un ou plusieurs rapports d'audit.
+  \item Indexation des rapports afin de constituer une base de connaissances.
+  \item Recherche des informations pertinentes dans les rapports sélectionnés.
+  \item Interaction avec un assistant intelligent en langage naturel.
+  \item Génération de réponses contextualisées basées sur le contenu des rapports.
+  \item Affichage des sources utilisées pour justifier les réponses fournies.
+  \item Conservation de l'historique des conversations.
+\end{itemize}
+
+\section{Spécifications non fonctionnelles}
+\label{sec:spec-non-fonct}
+
+Les spécifications non fonctionnelles définissent les contraintes et les exigences de qualité auxquelles la plateforme Trustify doit satisfaire. Elles concernent les performances, la sécurité, la capacité d'évolution ainsi que les caractéristiques garantissant la fiabilité et la maintenabilité du système.
+
+\subsection{Performance}
+
+La plateforme doit être capable de traiter efficacement les demandes des utilisateurs et d'exécuter les analyses dans un délai raisonnable.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Réduire le temps nécessaire à l'analyse des dépôts GitHub.
+  \item Assurer une génération rapide des rapports d'audit.
+  \item Optimiser les temps de réponse de l'interface utilisateur.
+  \item Permettre le traitement simultané de plusieurs analyses.
+\end{itemize}
+
+\subsection{Sécurité}
+
+La sécurité constitue un aspect essentiel de la plateforme, notamment en raison de la manipulation de dépôts GitHub publics et privés.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Authentification sécurisée via GitHub OAuth.
+  \item Protection des jetons d'accès et des données sensibles.
+  \item Contrôle des accès aux ressources.
+  \item Communication sécurisée entre les services.
+  \item Conservation sécurisée des informations utilisateur.
+\end{itemize}
+
+\subsection{Scalabilité}
+
+La plateforme doit être conçue de manière à pouvoir évoluer facilement en fonction de l'augmentation du nombre d'utilisateurs ou de projets analysés.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Support d'un nombre croissant d'utilisateurs.
+  \item Possibilité d'ajouter de nouveaux microservices.
+  \item Déploiement indépendant des différents services.
+  \item Facilité d'intégration de nouveaux modules d'analyse.
+\end{itemize}
+
+\subsection{Disponibilité}
+
+La plateforme doit rester accessible aux utilisateurs tout en assurant la continuité des services proposés.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Disponibilité continue des services.
+  \item Gestion des erreurs et des exceptions.
+  \item Reprise automatique en cas d'échec d'un service.
+  \item Accès permanent aux rapports enregistrés.
+\end{itemize}
+
+\subsection{Maintenabilité}
+
+L'architecture du système doit faciliter les opérations de maintenance, de correction et d'évolution.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Code modulaire et facilement réutilisable.
+  \item Séparation des responsabilités entre les services.
+  \item Documentation du projet.
+  \item Facilité de correction et d'évolution.
+  \item Tests facilitant la validation des nouvelles versions.
+\end{itemize}
+
+\section{Modélisation UML}
+\label{sec:uml}
+
+La modélisation UML permet de représenter le fonctionnement de la plateforme Trustify avant son implémentation. Elle facilite la compréhension du système, des interactions entre les utilisateurs et les différents composants, ainsi que du déroulement des principaux processus métier.
+
+\subsection{Diagramme de cas d'utilisation}
+
+Le diagramme de cas d'utilisation présente les principales interactions entre les acteurs et le système. Deux acteurs principaux sont identifiés : le visiteur, qui peut créer un compte, s'authentifier par mot de passe ou via GitHub OAuth et vérifier son adresse e-mail, ainsi que l'analyste authentifié, qui accède aux fonctionnalités avancées de la plateforme. Après authentification, l'utilisateur peut gérer son espace de travail, lancer des analyses de dépôts GitHub publics ou privés, consulter les rapports générés, utiliser l'assistant intelligent basé sur le RAG et administrer ses conversations. Le diagramme met également en évidence le pipeline interne de traitement, comprenant la génération de l'environnement d'analyse, l'exécution des analyses de qualité et de sécurité, l'agrégation des résultats, la génération du rapport final via Gemini, son stockage ainsi que l'envoi de notifications. Enfin, il montre les interactions avec les services externes et l'utilisation de RabbitMQ pour assurer une communication asynchrone entre les différents microservices.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\textwidth]{images/image4.png}
+  \caption{Diagramme de cas d'utilisation}
+  \label{fig:uml-usecase}
+\end{figure}
+
+Ce diagramme permet donc de visualiser les services principaux de la plateforme du point de vue de l'utilisateur.
+
+\subsection{Diagramme de classes}
+
+Le diagramme de classes représente la structure statique du système. Il décrit les principales entités métier ainsi que les relations qui les unissent. La classe centrale Users est associée aux dépôts GitHub (Repositories), aux tâches d'analyse (Jobs), aux rapports générés (Reports), aux conversations avec l'assistant RAG (\texttt{Rag\_Conversations}) ainsi qu'aux jetons de rafraîchissement (\texttt{Refresh\_Tokens}). Les analyses produisent des résultats détaillés (Findings), qui sont ensuite agrégés afin de générer les rapports de due diligence. Une entité \texttt{Pending\_Users} est également utilisée pour gérer les inscriptions en attente de validation de l'adresse e-mail.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\textwidth]{images/image5.png}
+  \caption{Diagramme de classes}
+  \label{fig:uml-classes}
+\end{figure}
+
+Ce diagramme met en évidence l'organisation des données et les interactions entre les différentes composantes fonctionnelles de la plateforme.
+
+\subsection{Diagramme de séquence}
+
+Le diagramme de séquence décrit l'enchaînement des interactions entre les différents composants du système lors d'un scénario précis.
+
+\subsubsection{Diagramme de séquence de l'authentification}
+
+Ce diagramme de séquence décrit le processus d'authentification des utilisateurs au sein de la plateforme Trustify.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{images/image6.png}
+  \caption{Diagramme de séquence de l'authentification}
+  \label{fig:seq-auth}
+\end{figure}
+
+\subsubsection{Diagramme de séquence du processus d'analyse d'un dépôt GitHub}
+
+Ce diagramme de séquence illustre le déroulement complet du processus d'analyse d'un dépôt GitHub au sein de la plateforme Trustify.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{images/image7.png}
+  \caption{Diagramme de séquence du processus d'analyse d'un dépôt GitHub}
+  \label{fig:seq-analysis}
+\end{figure}
+
+\subsubsection{Diagramme de séquence du système RAG}
+
+Ce diagramme de séquence présente le fonctionnement du système RAG intégré à la plateforme.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{images/image8.png}
+  \caption{Diagramme de séquence du système RAG}
+  \label{fig:seq-rag}
+\end{figure}
+
+\subsection{Diagramme d'activité}
+
+Le diagramme d'activité illustre deux flux principaux de la plateforme : l'inscription d'un utilisateur et l'analyse d'un dépôt GitHub. Il met en évidence les étapes de validation, de traitement asynchrone et de génération des résultats.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.65\textwidth]{images/image9.jpg}
+  \caption{Diagramme d'activité d'inscription}
+  \label{fig:uml-activity}
+\end{figure}
+
+La figure ci-dessus présente le diagramme d'activité du processus d'inscription et de validation d'un compte utilisateur dans la plateforme Trustify. Le processus débute par la saisie des informations d'inscription, suivie de la vérification de la disponibilité de l'adresse e-mail. Si celle-ci est déjà utilisée, un message d'erreur est affiché. Dans le cas contraire, un compte temporaire est créé et un code de vérification est envoyé par e-mail. L'utilisateur saisit ensuite ce code, qui est contrôlé par le système. Si le code est invalide ou expiré, un nouveau code est généré et renvoyé. Une fois le code correctement validé, le compte est activé, permettant à l'utilisateur de se connecter et d'accéder à son tableau de bord.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.65\textwidth]{images/image10.jpg}
+  \caption{Diagramme d'activité d'analyse de dépôt}
+  \label{fig:uml-activity-analysis}
+\end{figure}
+
+\section{Architecture du système}
+\label{sec:archi}
+
+L'architecture de la plateforme Trustify repose sur une architecture à microservices. Elle met en évidence les différents composants du système ainsi que leurs interactions. Les requêtes des utilisateurs transitent par le frontend puis par l'API Gateway, qui les redirige vers les services métier appropriés. Le service d'ingestion récupère les dépôts GitHub et prépare l'environnement d'analyse, tandis que RabbitMQ assure la communication asynchrone entre les différents microservices. Les services d'analyse de qualité et de sécurité exécutent leurs traitements de manière indépendante, avant que le service de synthèse ne centralise les résultats afin de générer le rapport final, lequel est stocké dans un espace de stockage d'objets et référencé dans la base de données. En parallèle, un service RAG permet aux utilisateurs d'interroger les rapports générés grâce à une base vectorielle Qdrant, tandis qu'un service d'e-mails prend en charge l'envoi des notifications.
+
+\subsection{Architecture globale}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{images/image11.jpg}
+  \caption{Architecture globale de Trustify}
+  \label{fig:archi-globale}
+\end{figure}
+
+La figure ci-dessus présente l'architecture logicielle de la plateforme Trustify, basée sur une architecture à microservices. Elle met en évidence les différents composants du système ainsi que leurs interactions.
+
+\subsection{Description des composants}
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Frontend : développé avec Next.js, il constitue l'interface utilisateur permettant d'interagir avec l'ensemble des fonctionnalités de la plateforme.
+  \item API Gateway : point d'entrée unique des requêtes, il assure le routage vers les microservices appropriés ainsi que l'authentification et le contrôle d'accès.
+  \item Ingestion Service : récupère les dépôts GitHub sélectionnés, les clone dans un volume Docker sécurisé et déclenche les analyses via RabbitMQ.
+  \item RabbitMQ : assure la communication asynchrone entre les microservices en orchestrant les différentes étapes du pipeline de traitement.
+  \item Code Quality Service : analyse la qualité du code source en s'appuyant sur SonarQube afin d'évaluer les bugs, les vulnérabilités, les duplications, les code smells et la complexité.
+  \item Security Service : réalise les analyses de sécurité afin de détecter les vulnérabilités, les secrets exposés et les risques présents dans le dépôt.
+  \item Report Synthesis Service : agrège les résultats des différents services d'analyse, génère le rapport final de due diligence et le stocke dans Cloudflare R2.
+  \item RAG Service : permet aux utilisateurs d'interroger les rapports générés en utilisant un système de génération augmentée par récupération (RAG) basé sur une base vectorielle.
+  \item Qdrant (Vector Database) : stocke les représentations vectorielles des rapports afin de permettre une recherche sémantique efficace.
+  \item PostgreSQL : conserve les données de la plateforme, notamment les utilisateurs, les dépôts, les analyses, les conversations RAG et les rapports.
+  \item Cloudflare R2 : assure le stockage des rapports PDF et des fichiers générés.
+  \item Email Service (SMTP) : envoie les notifications et les e-mails de validation aux utilisateurs.
+  \item GitHub : fournit les dépôts Git à analyser ainsi que les mécanismes d'authentification OAuth.
+\end{itemize}
+
+\subsection{Flux de données}
+
+Le processus d'analyse débute lorsqu'un utilisateur authentifié sélectionne un dépôt GitHub depuis l'interface de la plateforme. La requête est transmise à l'API Gateway, qui la redirige vers l'Ingestion Service. Celui-ci clone le dépôt dans un environnement Docker sécurisé puis publie un message dans RabbitMQ afin de lancer les analyses. Les services d'analyse de qualité et de sécurité exécutent leurs traitements en parallèle avant de transmettre leurs résultats au Report Synthesis Service. Ce dernier centralise les informations, génère le rapport final, l'enregistre dans Cloudflare R2 et sauvegarde ses métadonnées dans PostgreSQL. Une notification est ensuite envoyée à l'utilisateur, qui peut consulter le rapport ou interagir avec celui-ci grâce à l'assistant intelligent RAG.
+
+\subsection{Liste du flux}
+
+Le flux de traitement peut être résumé par les étapes suivantes :
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item Authentification de l'utilisateur.
+  \item Sélection d'un dépôt GitHub.
+  \item Clonage sécurisé du dépôt par l'Ingestion Service.
+  \item Déclenchement du pipeline via RabbitMQ.
+  \item Analyse de la qualité du code avec SonarQube.
+  \item Analyse de la sécurité du dépôt.
+  \item Agrégation des résultats des analyses.
+  \item Génération et stockage du rapport de due diligence.
+  \item Enregistrement des informations dans PostgreSQL.
+  \item Envoi d'une notification à l'utilisateur.
+  \item Consultation du rapport depuis l'interface web.
+  \item Interrogation du rapport via l'assistant RAG utilisant Qdrant.
+\end{itemize}
+
+\subsection{Technologies utilisées}
+
+\techblock{images/image12.png}{Docker}{Docker est utilisé pour conteneuriser les différents services de la plateforme Trustify. Il permet d'exécuter chaque composant dans un environnement isolé et de simplifier le déploiement de l'ensemble du système \cite{docker-doc}.}
+
+\techblock{images/image13.png}{PostgreSQL}{PostgreSQL est utilisé comme base de données principale de la plateforme \cite{postgres-doc}.}
+
+\techblock{images/image14.png}{Flyway}{Flyway est utilisé pour gérer les migrations de la base de données \cite{flyway-doc}.}
+
+\techblock{images/image15.png}{RabbitMQ}{RabbitMQ est utilisé comme système de messagerie entre les microservices \cite{rabbitmq-doc}.}
+
+\techblock{images/image16.png}{Spring Boot}{Spring Boot est utilisé pour développer plusieurs microservices backend, notamment l'API Gateway, le service d'ingestion et le service de génération de rapports \cite{springboot-doc}.}
+
+\techblock{images/image17.png}{Python}{Python est utilisé pour développer certains services d'analyse \cite{python-doc}.}
+
+\techblock{images/image18.png}{Next.js}{Next.js est utilisé pour développer l'interface web de la plateforme \cite{nextjs-doc}.}
+
+\techblock{images/image19.png}{Gemini API}{Gemini API est utilisée pour intégrer des fonctionnalités d'intelligence artificielle au sein de la plateforme Trustify \cite{gemini-doc}.}
+
+\techblock{images/image20.png}{Cloudflare R2}{Cloudflare R2 est utilisé pour le stockage des fichiers générés, notamment les rapports PDF \cite{cloudflare-r2-doc}.}
+
+\techblock{images/image21.png}{API REST}{Les API REST assurent la communication entre le frontend et les différents microservices backend \cite{rest-doc}.}
+
+\subsection{Justification des choix architecturaux}
+
+L'architecture de la plateforme Trustify a été conçue afin de garantir la modularité, la maintenabilité et l'évolutivité du système. Les technologies retenues ont été sélectionnées en fonction de leurs performances, de leur maturité, de leur compatibilité avec une architecture microservices ainsi que de leur large adoption par la communauté des développeurs.
+
+Le Tableau~\ref{tab:tech-choices} présente les principales technologies retenues pour le développement de la plateforme Trustify, ainsi que les alternatives étudiées et les justifications ayant motivé leur sélection.
+
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{1.28}
+  \begin{tabularx}{0.97\textwidth}{>{\bfseries\arraybackslash}p{2.5cm}p{3.8cm}X}
+    \toprule
+    \rowcolor{ENIADBlue!12}
+    Technologie & Alternatives & Justification du choix \\
+    \midrule
+    Next.js & Angular, Vue.js & Choisi pour ses excellentes performances, son rendu optimisé, sa facilité d'intégration avec React et son architecture adaptée aux applications web modernes. \\
+    Spring Boot & Node.js (Express), ASP.NET Core, Quarkus & Sélectionné pour développer les microservices grâce à sa robustesse, sa modularité et son intégration avec l'écosystème Java. \\
+    Python & Java, Go, Node.js & Retenu pour les services d'analyse grâce à son riche écosystème de bibliothèques dédiées à l'automatisation et à l'intelligence artificielle. \\
+    PostgreSQL & MySQL, MariaDB, MongoDB & Choisi pour sa fiabilité, sa conformité aux standards SQL et sa gestion avancée des transactions. \\
+    RabbitMQ & Apache Kafka, ActiveMQ, Redis Streams & Utilisé pour assurer une communication asynchrone fiable entre les microservices et améliorer les performances lors de l'exécution des tâches longues. \\
+    Docker & Machines virtuelles, Podman & Adopté pour la conteneurisation des services afin de simplifier le déploiement et garantir un environnement d'exécution homogène. \\
+    SonarQube & Codacy, PMD, Checkstyle & Choisi pour son analyse statique complète du code, sa détection des bugs et des vulnérabilités et sa prise en charge de nombreux langages. \\
+    Gemini API & OpenAI GPT, Claude, Mistral AI & Retenue pour exploiter les modèles de langage afin de générer automatiquement des rapports d'audit clairs et structurés. \\
+    GitHub OAuth & Authentification classique, Auth0, Keycloak & Choisi pour permettre une authentification sécurisée et un accès contrôlé aux dépôts GitHub publics et privés sans gérer directement les identifiants des utilisateurs. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Justification des choix technologiques de la plateforme Trustify}
+  \label{tab:tech-choices}
+\end{table}
+
+\section{Gestion du projet}
+\label{sec:gestion-projet}
+
+Afin d'assurer une bonne organisation du travail et un suivi efficace de l'avancement du projet, nous avons adopté une méthodologie Agile basée sur Scrum. Cette approche nous a permis de planifier les différentes tâches, de répartir les responsabilités entre les membres de l'équipe et de suivre l'évolution du projet grâce à l'outil Trello.
+
+\subsection{Méthodologie Agile / Scrum}
+
+La réalisation de la plateforme Trustify s'est appuyée sur la méthodologie Agile Scrum, qui favorise un développement itératif et collaboratif.
+
+\subsection{Organisation du travail (Trello)}
+
+Afin d'assurer le suivi des différentes tâches, nous avons utilisé Trello, un outil de gestion de projet collaboratif permettant d'appliquer les principes de la méthodologie Agile Scrum.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/image22.png}
+  \caption{Tableau Trello utilisé pour le suivi de l'avancement du projet}
+  \label{fig:trello-board}
+\end{figure}
+
+Par la suite, le tableau Trello a été enrichi afin d'organiser le projet par thématiques.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/image23.png}
+  \caption{Organisation du projet sur Trello}
+  \label{fig:trello-organization}
+\end{figure}
+
+\subsection{Planning du projet (Diagramme de Gantt)}
+
+Le diagramme de Gantt présenté à la Figure~\ref{fig:gantt} illustre la planification des différentes phases de réalisation de la plateforme Trustify.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.95\textwidth]{images/image24.png}
+  \caption{Diagramme de Gantt illustrant le planning de réalisation du projet Trustify}
+  \label{fig:gantt}
+\end{figure}
+
+Au terme de ce chapitre, les principaux aspects liés à la conception de la plateforme Trustify ont été présentés. Les besoins fonctionnels et non fonctionnels ont permis de définir les exigences auxquelles le système doit répondre, tandis que les différents diagrammes UML ont facilité la modélisation de son fonctionnement. Par ailleurs, l'architecture retenue ainsi que les choix technologiques effectués garantissent une solution modulaire, performante et évolutive, adaptée aux objectifs du projet.
+
+\clearpage

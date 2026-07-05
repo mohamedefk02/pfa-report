@@ -1,0 +1,146 @@
+% ============================================================
+%  CHAPITRE 1
+% ============================================================
+
+\chapter{Contexte du projet}
+
+Ce chapitre présente le contexte général du projet ainsi que l'analyse des besoins ayant conduit au développement de la plateforme Trustify. La section \ref{sec:contexte} introduit la due diligence technique et la solution envisagée. La section \ref{sec:problematique} met en évidence les limites des méthodes classiques. La section \ref{sec:existant} compare les principales solutions existantes. Enfin, la section \ref{sec:solution} expose l'approche proposée et ses apports.
+
+\section{Présentation du projet}
+\label{sec:contexte}
+
+La transformation numérique des entreprises s'accompagne d'une augmentation constante de la taille et de la complexité des projets logiciels. Dans ce contexte, les organisations doivent s'assurer de la qualité, de la sécurité et de la maintenabilité des applications qu'elles développent, acquièrent ou intègrent.
+
+La due diligence technique, ou Technical Due Diligence, désigne l'ensemble des analyses permettant d'évaluer un projet logiciel avant une décision stratégique. Elle aide à identifier les risques techniques, à estimer la dette technique et à apprécier la capacité d'évolution d'une solution.
+
+Notre projet vise à automatiser cette démarche au sein d'une plateforme unifiée nommée Trustify.
+
+\section{Description générale de la plateforme}
+\label{sec:description}
+
+Trustify est une plateforme intelligente d'automatisation de la due diligence technique. Elle permet d'analyser des dépôts GitHub publics ou privés, d'évaluer la qualité du code, de détecter des vulnérabilités de sécurité et de générer des rapports d'audit structurés.
+
+Le fonctionnement global repose sur une chaîne d'étapes automatisées:
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item récupération sécurisée du dépôt GitHub;
+  \item exploration et parsing du code source;
+  \item calcul des métriques et indicateurs de qualité;
+  \item identification des points faibles et des risques;
+  \item génération automatique d'un rapport d'audit détaillé.
+\end{itemize}
+
+\section{Objectifs du projet}
+\label{sec:objectifs}
+
+Ce projet vise plusieurs objectifs principaux:
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item automatiser le processus d'audit technique des projets logiciels afin de réduire la dépendance à l'analyse manuelle;
+  \item réduire significativement le temps nécessaire pour évaluer un dépôt de code;
+  \item fournir des rapports d'audit fiables, structurés et professionnels;
+  \item améliorer la prise de décision pour les entreprises, investisseurs et équipes techniques;
+  \item rendre l'audit technique accessible à un public plus large, y compris des utilisateurs non experts.
+\end{itemize}
+
+La plateforme ambitionne ainsi d'apporter une solution innovante répondant aux besoins actuels du marché en matière d'analyse logicielle.
+
+\section{Problématique}
+\label{sec:problematique}
+
+\subsection{Limites des audits techniques traditionnels}
+
+Les approches classiques d'audit technique reposent principalement sur une analyse manuelle du code source, effectuée par des développeurs expérimentés ou des experts en architecture logicielle. Bien que cette méthode permette une compréhension approfondie du système, elle présente plusieurs limites importantes.
+
+Tout d'abord, elle est particulièrement consommatrice de temps. L'analyse ligne par ligne d'un code complexe nécessite un effort considérable, ce qui ralentit les processus décisionnels.
+
+Ensuite, cette approche dépend fortement des compétences et de l'expérience de l'expert chargé de l'audit. Deux auditeurs peuvent ainsi produire des résultats différents pour un même projet, introduisant une certaine subjectivité dans l'évaluation.
+
+Par ailleurs, les audits manuels sont susceptibles de comporter des erreurs ou des omissions, notamment dans le cas de projets volumineux. De plus, ils ne permettent pas une montée en charge efficace, rendant difficile l'analyse simultanée de plusieurs projets.
+
+Enfin, certaines organisations, en particulier les startups ou les petites entreprises, ne disposent pas des ressources humaines ou financières nécessaires pour mener ce type d'analyse de manière régulière.
+
+\subsection{Contraintes et défis des audits techniques traditionnels}
+
+Face à ces limitations, plusieurs enjeux majeurs émergent:
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item le temps, car la durée des audits traditionnels constitue un frein à la réactivité des entreprises;
+  \item la fiabilité, puisque la subjectivité des analyses humaines peut affecter la cohérence des résultats;
+  \item le coût, la mobilisation d'experts qualifiés représentant un investissement important;
+  \item la scalabilité, car les méthodes traditionnelles ne permettent pas d'analyser efficacement un grand nombre de projets en parallèle.
+\end{itemize}
+
+Dans un environnement technologique en constante évolution, ces enjeux soulignent la nécessité de repenser les méthodes d'audit technique en intégrant des solutions automatisées, rapides et fiables.
+
+\section{Étude de l'existant}
+\label{sec:existant}
+
+\subsection{SonarQube}
+
+SonarQube est une plateforme d'analyse statique du code source largement utilisée pour évaluer la qualité des applications logicielles \cite{sonarqube-doc}. Elle permet de détecter automatiquement les bugs, les vulnérabilités, les duplications de code ainsi que les problèmes de maintenabilité. Compatible avec de nombreux langages de programmation, SonarQube est fréquemment intégré aux chaînes d'intégration continue afin d'améliorer la qualité du code tout au long du développement.
+
+\subsection{Codacy}
+
+Codacy est une plateforme cloud d'analyse automatique du code qui aide les équipes de développement à améliorer la qualité et la sécurité de leurs projets \cite{codacy-doc}. Elle s'intègre directement aux dépôts GitHub, GitLab et Bitbucket afin d'effectuer des revues de code automatiques, de détecter les problèmes de qualité et de vérifier le respect des bonnes pratiques de développement.
+
+\subsection{GitHub Advanced Security}
+
+GitHub Advanced Security est une solution de sécurité intégrée à GitHub qui permet d'identifier les vulnérabilités et les risques de sécurité dès les premières phases du développement \cite{github-advanced-security-doc}. Elle propose plusieurs fonctionnalités, notamment l'analyse du code, la détection des secrets exposés et la surveillance des dépendances vulnérables.
+
+\subsection{Analyse comparative}
+
+Le Tableau~\ref{tab:comparatif} présente une comparaison entre les différentes solutions d'audit logiciel selon plusieurs critères.
+
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabularx}{0.97\textwidth}{>{\bfseries\arraybackslash}p{3.4cm}XXX}
+    \toprule
+    \rowcolor{ENIADBlue!12}
+    Critères de comparaison & SonarQube & Codacy & GitHub Advanced Security \\
+    \midrule
+    Objectif principal & Analyse de la qualité du code et de la dette technique & Revue automatique du code et contrôle de la qualité & Renforcement de la sécurité des dépôts GitHub \\
+    Type d'analyse & Analyse statique du code & Analyse statique du code & Analyse de sécurité du code et des dépendances \\
+    Support des dépôts GitHub & Publics et privés & Publics et privés & Publics et privés \\
+    Rapports générés & Rapports techniques destinés aux développeurs & Rapports de qualité du code & Rapports de sécurité \\
+    Public cible & Développeurs et équipes qualité & Développeurs & Développeurs et équipes de sécurité \\
+    Analyse centralisée & Limitée à la qualité du code & Principalement la qualité du code & Principalement la sécurité \\
+    Facilité d'interprétation des résultats & Nécessite des connaissances techniques & Nécessite des connaissances techniques & Nécessite des connaissances en cybersécurité \\
+    Valeur ajoutée & Détection des défauts de qualité & Automatisation des revues de code & Détection des vulnérabilités de sécurité \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Comparaison des principales solutions d'audit logiciel}
+  \label{tab:comparatif}
+\end{table}
+
+\section{Solution proposée}
+\label{sec:solution}
+
+\subsection{Principe de la plateforme}
+
+Pour répondre à la problématique identifiée, nous proposons une plateforme intelligente Trustify capable d'automatiser l'analyse technique des dépôts GitHub.
+
+Le principe de fonctionnement repose sur l'intégration de mécanismes d'analyse statique du code, combinés à des règles d'évaluation basées sur les bonnes pratiques du génie logiciel. La plateforme examine différents aspects du projet, tels que la qualité du code, la complexité des fonctions et des classes, la structure globale de l'application, le respect des standards de développement et la présence de duplications ou d'anomalies.
+
+\subsection{Valeur ajoutée}
+
+La solution proposée se distingue par plusieurs apports significatifs:
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item une réduction du temps d'analyse, passant de plusieurs jours à quelques minutes;
+  \item une standardisation des audits, garantissant des résultats cohérents et reproductibles;
+  \item une accessibilité accrue, permettant à des utilisateurs non experts d'obtenir une analyse pertinente;
+  \item une capacité à analyser plusieurs projets simultanément;
+  \item une génération automatique de rapports professionnels prêts à être exploités.
+\end{itemize}
+
+\subsection{Cas d'utilisation}
+
+La plateforme peut être utilisée dans différents contextes professionnels:
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item entreprises: évaluation technique de projets avant acquisition, fusion ou intégration;
+  \item investisseurs: analyse du niveau technique de startups avant prise de participation;
+  \item équipes techniques: réalisation d'audits internes pour améliorer la qualité et la maintenabilité du code;
+  \item développeurs indépendants: auto-évaluation de leurs projets afin d'identifier les axes d'amélioration.
+\end{itemize}
+
+Ces cas d'utilisation illustrent la polyvalence de la solution ainsi que sa capacité à répondre à des besoins variés dans le domaine du développement logiciel.
+
+\clearpage

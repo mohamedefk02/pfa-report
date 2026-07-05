@@ -1,0 +1,114 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Remerciements}{i}{chapter*.1}%
+\contentsline {chapter}{Résumé}{ii}{chapter*.2}%
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Abstract}{iii}{chapter*.3}%
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{\pRLE {\arabicfont الملخص}}{iv}{chapter*.4}%
+\contentsline {chapter}{Liste d'abréviations}{1}{chapter*.5}%
+\contentsline {chapter}{Introduction Générale}{2}{chapter*.6}%
+\contentsline {chapter}{\numberline {1}Contexte du projet}{3}{chapter.1}%
+\contentsline {section}{\numberline {1}Présentation du projet}{3}{section.1.1}%
+\contentsline {section}{\numberline {2}Description générale de la plateforme}{3}{section.1.2}%
+\contentsline {section}{\numberline {3}Objectifs du projet}{4}{section.1.3}%
+\contentsline {section}{\numberline {4}Problématique}{4}{section.1.4}%
+\contentsline {subsection}{\numberline {4.1}Limites des audits techniques traditionnels}{4}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {4.2}Contraintes et défis des audits techniques traditionnels}{5}{subsection.1.4.2}%
+\contentsline {section}{\numberline {5}Étude de l'existant}{5}{section.1.5}%
+\contentsline {subsection}{\numberline {5.1}SonarQube}{5}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {5.2}Codacy}{6}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {5.3}GitHub Advanced Security}{6}{subsection.1.5.3}%
+\contentsline {subsection}{\numberline {5.4}Analyse comparative}{6}{subsection.1.5.4}%
+\contentsline {section}{\numberline {6}Solution proposée}{7}{section.1.6}%
+\contentsline {subsection}{\numberline {6.1}Principe de la plateforme}{7}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {6.2}Valeur ajoutée}{8}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {6.3}Cas d'utilisation}{8}{subsection.1.6.3}%
+\contentsline {chapter}{\numberline {2}Conception et modélisation du système}{9}{chapter.2}%
+\contentsline {section}{\numberline {1}Spécifications fonctionnelles}{9}{section.2.1}%
+\contentsline {subsection}{\numberline {1.1}Gestion des utilisateurs}{9}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {1.2}Analyse des dépôts GitHub}{10}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {1.3}Analyse de la qualité du code}{10}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {1.4}Analyse de la sécurité}{10}{subsection.2.1.4}%
+\contentsline {subsection}{\numberline {1.5}Génération et consultation des rapports}{11}{subsection.2.1.5}%
+\contentsline {subsection}{\numberline {1.6}Assistant intelligent basé sur le système RAG}{11}{subsection.2.1.6}%
+\contentsline {section}{\numberline {2}Spécifications non fonctionnelles}{11}{section.2.2}%
+\contentsline {subsection}{\numberline {2.1}Performance}{12}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2}Sécurité}{12}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.3}Scalabilité}{12}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.4}Disponibilité}{12}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.5}Maintenabilité}{13}{subsection.2.2.5}%
+\contentsline {section}{\numberline {3}Modélisation UML}{13}{section.2.3}%
+\contentsline {subsection}{\numberline {3.1}Diagramme de cas d'utilisation}{13}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {3.2}Diagramme de classes}{14}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {3.3}Diagramme de séquence}{15}{subsection.2.3.3}%
+\contentsline {subsubsection}{Diagramme de séquence de l'authentification}{15}{subsubsection*.10}%
+\contentsline {subsubsection}{Diagramme de séquence du processus d'analyse d'un dépôt GitHub}{16}{subsubsection*.12}%
+\contentsline {subsubsection}{Diagramme de séquence du système RAG}{17}{subsubsection*.14}%
+\contentsline {subsection}{\numberline {3.4}Diagramme d'activité}{18}{subsection.2.3.4}%
+\contentsline {section}{\numberline {4}Architecture du système}{20}{section.2.4}%
+\contentsline {subsection}{\numberline {4.1}Architecture globale}{21}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {4.2}Description des composants}{21}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {4.3}Flux de données}{22}{subsection.2.4.3}%
+\contentsline {subsection}{\numberline {4.4}Liste du flux}{22}{subsection.2.4.4}%
+\contentsline {subsection}{\numberline {4.5}Technologies utilisées}{23}{subsection.2.4.5}%
+\contentsline {subsection}{\numberline {4.6}Justification des choix architecturaux}{24}{subsection.2.4.6}%
+\contentsline {section}{\numberline {5}Gestion du projet}{26}{section.2.5}%
+\contentsline {subsection}{\numberline {5.1}Méthodologie Agile / Scrum}{26}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {5.2}Organisation du travail (Trello)}{26}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {5.3}Planning du projet (Diagramme de Gantt)}{27}{subsection.2.5.3}%
+\contentsline {chapter}{\numberline {3}Réalisation et implémentation}{29}{chapter.3}%
+\contentsline {section}{\numberline {1}Environnement de développement}{29}{section.3.1}%
+\contentsline {section}{\numberline {2}Implémentation du système}{31}{section.3.2}%
+\contentsline {subsection}{\numberline {2.1}Backend}{31}{subsection.3.2.1}%
+\contentsline {subsubsection}{Architecture backend}{31}{subsubsection*.24}%
+\contentsline {subsubsection}{Services métier}{31}{subsubsection*.25}%
+\contentsline {paragraph}{API Gateway}{31}{paragraph*.26}%
+\contentsline {paragraph}{Ingestion Service}{31}{paragraph*.27}%
+\contentsline {paragraph}{Code Quality Service}{31}{paragraph*.28}%
+\contentsline {paragraph}{Security Service}{31}{paragraph*.29}%
+\contentsline {paragraph}{Report Service}{31}{paragraph*.30}%
+\contentsline {paragraph}{Email Service}{31}{paragraph*.31}%
+\contentsline {paragraph}{RAG Service}{32}{paragraph*.32}%
+\contentsline {subsection}{\numberline {2.2}Frontend}{32}{subsection.3.2.2}%
+\contentsline {subsubsection}{Interfaces}{32}{subsubsection*.33}%
+\contentsline {subsubsection}{Composants}{32}{subsubsection*.34}%
+\contentsline {section}{\numberline {3}API et communication}{32}{section.3.3}%
+\contentsline {subsection}{\numberline {3.1}Endpoints REST}{32}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.2}Échanges JSON}{33}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3}Communication asynchrone avec RabbitMQ}{33}{subsection.3.3.3}%
+\contentsline {section}{\numberline {4}Processus d'analyse automatisée}{33}{section.3.4}%
+\contentsline {subsection}{\numberline {4.1}Récupération du dépôt GitHub}{34}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {4.2}Analyse du code}{34}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {4.3}Génération du rapport}{34}{subsection.3.4.3}%
+\contentsline {section}{\numberline {5}Sécurité du système}{34}{section.3.5}%
+\contentsline {subsection}{\numberline {5.1}Accès aux dépôts privés}{35}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {5.2}Protection des données}{35}{subsection.3.5.2}%
+\contentsline {paragraph}{Authentification et gestion des sessions}{35}{paragraph*.36}%
+\contentsline {paragraph}{Protection des informations sensibles}{35}{paragraph*.37}%
+\contentsline {paragraph}{Isolation des microservices}{35}{paragraph*.38}%
+\contentsline {paragraph}{Sécurisation des communications}{35}{paragraph*.39}%
+\contentsline {paragraph}{Protection des données stockées}{35}{paragraph*.40}%
+\contentsline {subsection}{\numberline {5.3}Synthèse des mécanismes de sécurité}{35}{subsection.3.5.3}%
+\contentsline {chapter}{\numberline {4}Présentation et validation de la solution}{37}{chapter.4}%
+\contentsline {section}{\numberline {1}Présentation de la plateforme}{37}{section.4.1}%
+\contentsline {subsection}{\numberline {1.1}Interface utilisateur}{37}{subsection.4.1.1}%
+\contentsline {subsubsection}{Authentification}{38}{subsubsection*.42}%
+\contentsline {paragraph}{Connexion}{38}{paragraph*.43}%
+\contentsline {paragraph}{Inscription}{38}{paragraph*.44}%
+\contentsline {paragraph}{Tableau de bord}{39}{paragraph*.45}%
+\contentsline {subsubsection}{Lancement d'une analyse}{40}{subsubsection*.48}%
+\contentsline {paragraph}{Analyse d'un dépôt GitHub public}{40}{paragraph*.49}%
+\contentsline {paragraph}{Analyse d'un dépôt GitHub privé}{41}{paragraph*.50}%
+\contentsline {paragraph}{Liste des rapports}{41}{paragraph*.51}%
+\contentsline {paragraph}{Détail d'un rapport}{42}{paragraph*.52}%
+\contentsline {paragraph}{Assistant intelligent}{42}{paragraph*.53}%
+\contentsline {paragraph}{Documentation}{43}{paragraph*.54}%
+\contentsline {subsection}{\numberline {1.2}Parcours utilisateur}{43}{subsection.4.1.2}%
+\contentsline {section}{\numberline {2}Tests et validation}{45}{section.4.2}%
+\contentsline {subsection}{\numberline {2.1}Stratégie de test}{45}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {2.2}Résultats obtenus}{47}{subsection.4.2.2}%
+\contentsline {section}{\numberline {3}Discussion}{47}{section.4.3}%
+\contentsline {subsection}{\numberline {3.1}Points forts}{47}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {3.2}Limites}{48}{subsection.4.3.2}%
+\contentsline {chapter}{Conclusion Générale}{49}{chapter*.60}%
+\contentsline {chapter}{Bibliographie}{50}{chapter*.61}%

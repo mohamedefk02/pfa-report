@@ -1,0 +1,392 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{sonarqube-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=613a509c0f3517ba4012a7935077b773}{%
+           family={{SonarSource}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{613a509c0f3517ba4012a7935077b773}
+      \strng{fullhash}{613a509c0f3517ba4012a7935077b773}
+      \strng{fullhashraw}{613a509c0f3517ba4012a7935077b773}
+      \strng{bibnamehash}{613a509c0f3517ba4012a7935077b773}
+      \strng{authorbibnamehash}{613a509c0f3517ba4012a7935077b773}
+      \strng{authornamehash}{613a509c0f3517ba4012a7935077b773}
+      \strng{authorfullhash}{613a509c0f3517ba4012a7935077b773}
+      \strng{authorfullhashraw}{613a509c0f3517ba4012a7935077b773}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{SonarQube Documentation}
+      \verb{urlraw}
+      \verb https://docs.sonarsource.com/sonarqube/
+      \endverb
+      \verb{url}
+      \verb https://docs.sonarsource.com/sonarqube/
+      \endverb
+    \endentry
+    \entry{codacy-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=f981a67bc1d167ec9fa0656f7ac0f254}{%
+           family={{Codacy}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \strng{fullhash}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \strng{fullhashraw}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \strng{bibnamehash}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \strng{authorbibnamehash}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \strng{authornamehash}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \strng{authorfullhash}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \strng{authorfullhashraw}{f981a67bc1d167ec9fa0656f7ac0f254}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Codacy Documentation}
+      \verb{urlraw}
+      \verb https://docs.codacy.com/
+      \endverb
+      \verb{url}
+      \verb https://docs.codacy.com/
+      \endverb
+    \endentry
+    \entry{github-advanced-security-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=d3b7c913cd04ebfec0e9ec32cb6fd58c}{%
+           family={{GitHub}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{fullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{fullhashraw}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{bibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorbibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authornamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorfullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorfullhashraw}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{GitHub Advanced Security Documentation}
+      \verb{urlraw}
+      \verb https://docs.github.com/en/code-security
+      \endverb
+      \verb{url}
+      \verb https://docs.github.com/en/code-security
+      \endverb
+    \endentry
+    \entry{docker-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=c5fd214cdd0d2b3b4272e73b022ba5c2}{%
+           family={{Docker}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \strng{fullhash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \strng{fullhashraw}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \strng{bibnamehash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \strng{authorbibnamehash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \strng{authornamehash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \strng{authorfullhash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \strng{authorfullhashraw}{c5fd214cdd0d2b3b4272e73b022ba5c2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Docker Documentation}
+      \verb{urlraw}
+      \verb https://docs.docker.com/
+      \endverb
+      \verb{url}
+      \verb https://docs.docker.com/
+      \endverb
+    \endentry
+    \entry{postgres-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=36423acfb135ffe286ea438eafcb0bc6}{%
+           family={{PostgreSQL Global Development Group}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{fullhash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{fullhashraw}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{bibnamehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authorbibnamehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authornamehash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authorfullhash}{36423acfb135ffe286ea438eafcb0bc6}
+      \strng{authorfullhashraw}{36423acfb135ffe286ea438eafcb0bc6}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{PostgreSQL Documentation}
+      \verb{urlraw}
+      \verb https://www.postgresql.org/docs/
+      \endverb
+      \verb{url}
+      \verb https://www.postgresql.org/docs/
+      \endverb
+    \endentry
+    \entry{flyway-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=05c6b96d79785c19975264af161f7108}{%
+           family={{Redgate}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{05c6b96d79785c19975264af161f7108}
+      \strng{fullhash}{05c6b96d79785c19975264af161f7108}
+      \strng{fullhashraw}{05c6b96d79785c19975264af161f7108}
+      \strng{bibnamehash}{05c6b96d79785c19975264af161f7108}
+      \strng{authorbibnamehash}{05c6b96d79785c19975264af161f7108}
+      \strng{authornamehash}{05c6b96d79785c19975264af161f7108}
+      \strng{authorfullhash}{05c6b96d79785c19975264af161f7108}
+      \strng{authorfullhashraw}{05c6b96d79785c19975264af161f7108}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Flyway Documentation}
+      \verb{urlraw}
+      \verb https://documentation.red-gate.com/fd
+      \endverb
+      \verb{url}
+      \verb https://documentation.red-gate.com/fd
+      \endverb
+    \endentry
+    \entry{rabbitmq-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=93933c6ca68705cf2c6eee19987428b0}{%
+           family={{Broadcom}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{93933c6ca68705cf2c6eee19987428b0}
+      \strng{fullhash}{93933c6ca68705cf2c6eee19987428b0}
+      \strng{fullhashraw}{93933c6ca68705cf2c6eee19987428b0}
+      \strng{bibnamehash}{93933c6ca68705cf2c6eee19987428b0}
+      \strng{authorbibnamehash}{93933c6ca68705cf2c6eee19987428b0}
+      \strng{authornamehash}{93933c6ca68705cf2c6eee19987428b0}
+      \strng{authorfullhash}{93933c6ca68705cf2c6eee19987428b0}
+      \strng{authorfullhashraw}{93933c6ca68705cf2c6eee19987428b0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{RabbitMQ Documentation}
+      \verb{urlraw}
+      \verb https://www.rabbitmq.com/docs
+      \endverb
+      \verb{url}
+      \verb https://www.rabbitmq.com/docs
+      \endverb
+    \endentry
+    \entry{springboot-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=d61a292079a7bab34a8517f4c80b5ef5}{%
+           family={{VMware Broadcom}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{d61a292079a7bab34a8517f4c80b5ef5}
+      \strng{fullhash}{d61a292079a7bab34a8517f4c80b5ef5}
+      \strng{fullhashraw}{d61a292079a7bab34a8517f4c80b5ef5}
+      \strng{bibnamehash}{d61a292079a7bab34a8517f4c80b5ef5}
+      \strng{authorbibnamehash}{d61a292079a7bab34a8517f4c80b5ef5}
+      \strng{authornamehash}{d61a292079a7bab34a8517f4c80b5ef5}
+      \strng{authorfullhash}{d61a292079a7bab34a8517f4c80b5ef5}
+      \strng{authorfullhashraw}{d61a292079a7bab34a8517f4c80b5ef5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Spring Boot Documentation}
+      \verb{urlraw}
+      \verb https://docs.spring.io/spring-boot/
+      \endverb
+      \verb{url}
+      \verb https://docs.spring.io/spring-boot/
+      \endverb
+    \endentry
+    \entry{python-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=c7b5508dc5e59a2846d22617276cc27c}{%
+           family={{Python Software Foundation}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{fullhashraw}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{bibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorbibnamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authornamehash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhash}{c7b5508dc5e59a2846d22617276cc27c}
+      \strng{authorfullhashraw}{c7b5508dc5e59a2846d22617276cc27c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Python Documentation}
+      \verb{urlraw}
+      \verb https://docs.python.org/3/
+      \endverb
+      \verb{url}
+      \verb https://docs.python.org/3/
+      \endverb
+    \endentry
+    \entry{nextjs-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=dc173d57136dbe619cbccee88ee6421c}{%
+           family={{Vercel}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{fullhash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{fullhashraw}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{bibnamehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authorbibnamehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authornamehash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authorfullhash}{dc173d57136dbe619cbccee88ee6421c}
+      \strng{authorfullhashraw}{dc173d57136dbe619cbccee88ee6421c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Next.js Documentation}
+      \verb{urlraw}
+      \verb https://nextjs.org/docs
+      \endverb
+      \verb{url}
+      \verb https://nextjs.org/docs
+      \endverb
+    \endentry
+    \entry{gemini-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=8b36e9207c24c76e6719268e49201d94}{%
+           family={{Google}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{fullhash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{fullhashraw}{8b36e9207c24c76e6719268e49201d94}
+      \strng{bibnamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorbibnamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authornamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorfullhash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorfullhashraw}{8b36e9207c24c76e6719268e49201d94}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Gemini API Documentation}
+      \verb{urlraw}
+      \verb https://ai.google.dev/gemini-api/docs
+      \endverb
+      \verb{url}
+      \verb https://ai.google.dev/gemini-api/docs
+      \endverb
+    \endentry
+    \entry{cloudflare-r2-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=3f07179a07b2a7661e37a3fd0e652a07}{%
+           family={{Cloudflare}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{fullhash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{fullhashraw}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{bibnamehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authorbibnamehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authornamehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authorfullhash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authorfullhashraw}{3f07179a07b2a7661e37a3fd0e652a07}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Cloudflare R2 Documentation}
+      \verb{urlraw}
+      \verb https://developers.cloudflare.com/r2/
+      \endverb
+      \verb{url}
+      \verb https://developers.cloudflare.com/r2/
+      \endverb
+    \endentry
+    \entry{rest-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=eace3534eb86e51f9a1db37427425ce9}{%
+           family={{MDN Web Docs}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{eace3534eb86e51f9a1db37427425ce9}
+      \strng{fullhash}{eace3534eb86e51f9a1db37427425ce9}
+      \strng{fullhashraw}{eace3534eb86e51f9a1db37427425ce9}
+      \strng{bibnamehash}{eace3534eb86e51f9a1db37427425ce9}
+      \strng{authorbibnamehash}{eace3534eb86e51f9a1db37427425ce9}
+      \strng{authornamehash}{eace3534eb86e51f9a1db37427425ce9}
+      \strng{authorfullhash}{eace3534eb86e51f9a1db37427425ce9}
+      \strng{authorfullhashraw}{eace3534eb86e51f9a1db37427425ce9}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{REST API Overview}
+      \verb{urlraw}
+      \verb https://developer.mozilla.org/en-US/docs/Glossary/REST
+      \endverb
+      \verb{url}
+      \verb https://developer.mozilla.org/en-US/docs/Glossary/REST
+      \endverb
+    \endentry
+    \entry{github-oauth-doc}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=d3b7c913cd04ebfec0e9ec32cb6fd58c}{%
+           family={{GitHub}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{fullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{fullhashraw}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{bibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorbibnamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authornamehash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorfullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \strng{authorfullhashraw}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Building OAuth Apps}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://docs.github.com/en/apps/oauth-apps/building-oauth-apps
+      \endverb
+      \verb{url}
+      \verb https://docs.github.com/en/apps/oauth-apps/building-oauth-apps
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

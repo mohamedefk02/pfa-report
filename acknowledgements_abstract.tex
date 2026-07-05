@@ -1,0 +1,96 @@
+% ============================================================
+%  REMERCIEMENTS / RESUME / ABSTRACT / ARABIC SUMMARY
+% ============================================================
+
+\chapter*{Remerciements}
+\addcontentsline{toc}{chapter}{Remerciements}
+\markboth{Remerciements}{Remerciements}
+
+Nous souhaitons exprimer notre profonde gratitude à notre encadrant académique, Pr. BOUDCHICHE Mohamed, pour sa disponibilité, ses conseils, sa rigueur et son accompagnement constant tout au long de ce projet. Ses orientations ont grandement contribué à la qualité du travail réalisé.
+
+Nous remercions également les membres du jury pour le temps consacré à l'évaluation de ce projet ainsi que pour l'intérêt qu'ils lui portent. Leurs remarques et recommandations seront précieuses pour la suite de notre parcours.
+
+Nos remerciements vont aussi à toutes les personnes qui nous ont apporté leur aide, leurs conseils ou leur soutien technique durant le développement de Trustify. Chaque échange et chaque suggestion ont contribué à faire avancer ce travail.
+
+Enfin, nous adressons une pensée particulière à nos familles et à nos proches pour leur confiance, leur patience et leur soutien indéfectible.
+
+\clearpage
+
+\chapter*{Résumé}
+\addcontentsline{toc}{chapter}{Résumé}
+\markboth{Résumé}{Résumé}
+
+Dans un contexte où les projets logiciels gagnent en complexité et où les décisions d'investissement, d'acquisition ou d'intégration doivent être prises rapidement, l'audit technique constitue une étape essentielle pour évaluer la qualité, la sécurité et la maintenabilité d'un logiciel. Toutefois, les méthodes traditionnelles reposent principalement sur des analyses manuelles, longues, coûteuses et dépendantes de l'expertise des auditeurs.
+
+Ce projet a pour objectif de concevoir et de développer Trustify, une plateforme intelligente d'automatisation de la due diligence technique permettant d'analyser des dépôts GitHub publics et privés. La solution vise à fournir une évaluation fiable de la qualité du code et des risques de sécurité tout en générant automatiquement des rapports d'audit détaillés.
+
+La réalisation repose sur une architecture microservices. Le backend a été développé avec Spring Boot et Python, tandis que Next.js a été utilisé pour l'interface utilisateur. La communication entre les services s'appuie sur des API REST et RabbitMQ. SonarQube assure l'analyse statique du code, GitHub OAuth garantit un accès sécurisé aux dépôts privés et Gemini API permet de générer des synthèses intelligentes.
+
+Les résultats obtenus montrent que la plateforme automatise l'ensemble du processus d'audit technique, depuis la récupération sécurisée des dépôts jusqu'à la génération de rapports détaillés. L'architecture retenue offre une solution modulaire, évolutive et facilement maintenable, tout en réduisant considérablement le temps nécessaire à l'évaluation d'un projet logiciel.
+
+À l'avenir, la plateforme pourra être enrichie par l'intégration de nouveaux outils d'analyse, l'amélioration du système RAG, l'ajout de nouvelles métriques et la prise en charge d'autres plateformes d'hébergement de code source.
+
+\vspace{0.8em}
+\begin{tcolorbox}[
+  colback=ENIADLightBlue!40, colframe=ENIADBlue,
+  title={\textbf{Mots-clés}}, fonttitle=\bfseries\small,
+  arc=4pt, boxrule=0.8pt
+]
+  Due Diligence Technique, Microservices, Analyse statique de code, GitHub, Intelligence Artificielle
+\end{tcolorbox}
+
+\clearpage
+
+\begin{otherlanguage}{english}
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+\markboth{Abstract}{Abstract}
+
+In a context where software projects are becoming increasingly complex and where investment, acquisition, and integration decisions must be made rapidly, technical due diligence has become an essential process for assessing software quality, security, and maintainability. However, traditional auditing approaches rely heavily on manual code reviews, which are often time-consuming, costly, and highly dependent on the expertise of auditors.
+
+This project aims to design and develop Trustify, an intelligent platform that automates technical due diligence by analyzing both public and private GitHub repositories. The solution provides a reliable assessment of source code quality and security risks while automatically generating detailed audit reports.
+
+The implementation is based on a microservices architecture. The backend was developed with Spring Boot and Python, while Next.js was used for the user interface. Communication between services relies on REST APIs and RabbitMQ. SonarQube performs static code analysis, GitHub OAuth secures access to private repositories, and Gemini API generates intelligent summaries.
+
+The results show that the platform automates the entire technical audit workflow, from secure repository retrieval to detailed report generation. The adopted architecture offers a modular, scalable, and maintainable solution while significantly reducing the time required to assess software projects.
+
+Future work includes integrating additional analysis tools, improving the RAG system, extending quality metrics, and supporting more source code hosting platforms.
+
+\vspace{0.8em}
+\begin{tcolorbox}[
+  colback=ENIADLightBlue!40, colframe=ENIADBlue,
+  title={\textbf{Keywords}}, fonttitle=\bfseries\small,
+  arc=4pt, boxrule=0.8pt
+]
+  Technical due diligence, microservices, static code analysis, GitHub, artificial intelligence
+\end{tcolorbox}
+\end{otherlanguage}
+
+\clearpage
+
+\chapter*{\hfill\RL{\arabicfont الملخص}}
+\addcontentsline{toc}{chapter}{\RL{\arabicfont الملخص}}
+\markboth{}{}
+
+\begin{RTL}
+\arabicfont
+في ظل التطور المتسارع للمشاريع البرمجية وتزايد تعقيدها، أصبحت عملية التدقيق التقني خطوة أساسية لتقييم جودة البرمجيات ومستوى أمانها وقابليتها للصيانة، خاصةً عند اتخاذ قرارات الاستثمار أو الاستحواذ أو دمج الأنظمة. غير أن أساليب التدقيق التقليدية تعتمد في الغالب على المراجعة اليدوية للشيفرة المصدرية، مما يجعلها عملية تستغرق وقتًا طويلًا وتتطلب خبرة تقنية عالية.
+
+يهدف هذا المشروع إلى تصميم وتطوير منصة ذكية لأتمتة عملية التدقيق التقني من خلال تحليل مستودعات الشيفرة المصدرية العامة والخاصة. وتوفر المنصة تقييماً شاملاً لجودة الشيفرة والمخاطر الأمنية، مع إنشاء تقارير تدقيق مفصلة تساعد الشركات والمستثمرين وفرق التطوير على اتخاذ قرارات أكثر دقة وفعالية.
+
+تعتمد المنصة على معمارية حديثة وقابلة للتوسع، تتيح تنفيذ عمليات التحليل بشكل آلي ومنظم، كما توفر نظامًا ذكيًا يعتمد على تقنية الاسترجاع المعزز بالتوليد (RAG)، مما يسمح للمستخدم بالتفاعل مع تقارير التدقيق وطرح الأسئلة المتعلقة بها والحصول على إجابات دقيقة تستند إلى محتوى التقارير نفسها.
+
+أظهرت النتائج قدرة المنصة على أتمتة دورة التدقيق التقني بالكامل، بدءًا من تحليل المستودعات وصولًا إلى إنشاء تقارير تدقيق شاملة، مع توفير مساعد ذكي يسهل فهم نتائج التحليل واستخلاص المعلومات المهمة منها. كما تتميز المنصة بالمرونة وسهولة التطوير والصيانة، وقد تم نشرها لتكون جاهزة للاستخدام، مع تقليل ملحوظ في الوقت والجهد اللازمين لإجراء عمليات التدقيق مقارنةً بالأساليب التقليدية.
+
+وفي المستقبل، يمكن تطوير المنصة من خلال دمج أدوات تحليل إضافية، وتحسين قدرات نظام الاسترجاع المعزز بالتوليد، وإضافة مؤشرات جديدة لتقييم جودة وأمن البرمجيات, بالإضافة إلى دعم منصات أخرى لاستضافة الشيفرة المصدرية وتعزيز قابلية التوسع والأداء.
+
+\vspace{0.8em}
+\begin{tcolorbox}[
+  colback=ENIADLightBlue!40, colframe=ENIADBlue,
+  title={\textbf{الكلمات المفتاحية}}, fonttitle=\bfseries\small,
+  arc=4pt, boxrule=0.8pt
+]
+  التدقيق التقني، جودة البرمجيات، أمن البرمجيات، الخدمات المصغرة، الاسترجاع المعزز بالتوليد، الذكاء الاصطناعي
+\end{tcolorbox}
+\end{RTL}
+\clearpage

@@ -1,0 +1,215 @@
+% ============================================================
+%  CHAPITRE 3
+% ============================================================
+
+\chapter{Réalisation et implémentation}
+
+Après avoir présenté la conception et la modélisation de la plateforme Trustify, ce chapitre est consacré à sa réalisation et à son implémentation. Il décrit les principales étapes de développement de la solution, les technologies mises en œuvre ainsi que les différents composants développés pour répondre aux besoins identifiés.
+
+La section \ref{sec:env-dev} présente l'environnement de développement utilisé pour la réalisation de la plateforme. La section \ref{sec:impl-systeme} décrit l'implémentation du système, en détaillant le backend, le frontend ainsi que les mécanismes de communication entre les différents services. La section \ref{sec:processus-analyse} est consacrée au processus d'analyse automatisée. Enfin, la section \ref{sec:securite-systeme} présente les mécanismes de sécurité mis en place.
+
+\section{Environnement de développement}
+\label{sec:env-dev}
+
+Le Tableau~\ref{tab:env-dev} présente l'ensemble des outils, technologies et environnements logiciels utilisés pour le développement de la plateforme Trustify.
+
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{1.28}
+  \begin{tabularx}{0.97\textwidth}{>{\bfseries\arraybackslash}p{4.5cm}p{2.8cm}X}
+    \toprule
+    \rowcolor{ENIADBlue!12}
+    Outil / Technologie & Version utilisée & Rôle dans le projet \\
+    \midrule
+    Java & 17 & Runtime principal des services backend Spring Boot. \\
+    Spring Boot & 3.5.11 & Framework principal des services backend. \\
+    \mbox{Spring Cloud Gateway} & 2025.0.1 & Mise en place de l'API Gateway et du routage. \\
+    Next.js & 16.2.4 & Framework du frontend web. \\
+    React & 18.3.1 & Bibliothèque UI du frontend. \\
+    Tailwind CSS & 3.4.1 & Style et interface utilisateur. \\
+    TypeScript & 6.0.3 & Langage principal du frontend. \\
+    FastAPI & 0.117.1 & API backend du service de qualité. \\
+    Uvicorn & 0.36.0 & Serveur ASGI pour FastAPI. \\
+    PostgreSQL & 15 & Base de données principale du système. \\
+    RabbitMQ & 3-management & Messagerie asynchrone entre services. \\
+    SonarQube & Community & Analyse de qualité et sécurité du code. \\
+    Qdrant & v1.16.2 & Base vectorielle pour la recherche/RAG. \\
+    Flyway & 10-alpine & Migrations de base de données. \\
+    OpenPDF & 1.3.43 & Génération de rapports PDF. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Environnement logiciel utilisé pour la réalisation de Trustify}
+  \label{tab:env-dev}
+\end{table}
+
+\clearpage
+\section{Implémentation du système}
+\label{sec:impl-systeme}
+
+\subsection{Backend}
+
+\subsubsection{Architecture backend}
+
+L'architecture backend de Trustify repose sur une approche microservices, dans laquelle chaque service est responsable d'une fonctionnalité spécifique. Cette organisation permet de découpler les différents composants de la plateforme, de faciliter leur maintenance et leur évolution, tout en améliorant leur scalabilité.
+
+\subsubsection{Services métier}
+
+\paragraph{API Gateway}
+L'API Gateway constitue le point d'entrée unique de la plateforme. Il reçoit l'ensemble des requêtes provenant du frontend, assure l'authentification des utilisateurs, vérifie les jetons JWT et redirige les requêtes vers les microservices appropriés.
+
+\paragraph{Ingestion Service}
+L'Ingestion Service est chargé de récupérer les dépôts GitHub sélectionnés par l'utilisateur. Après authentification, il clone le dépôt dans un espace de travail sécurisé, prépare les données nécessaires à l'analyse puis publie un message dans RabbitMQ afin de déclencher les différents traitements.
+
+\paragraph{Code Quality Service}
+Le Code Quality Service réalise l'analyse statique de la qualité du code source. Il exécute SonarQube afin de calculer différentes métriques telles que les bugs, les vulnérabilités, les duplications, la complexité du code et les code smells.
+
+\paragraph{Security Service}
+Le Security Service est responsable de l'analyse de sécurité du projet. Il recherche les vulnérabilités présentes dans les dépendances ainsi que les secrets potentiellement exposés dans le dépôt.
+
+\paragraph{Report Service}
+Le Report Service centralise les résultats provenant des différents microservices d'analyse. Il utilise Gemini API pour produire une synthèse intelligente, génère le rapport d'audit au format PDF, le stocke sur Cloudflare R2 puis le met à disposition de l'utilisateur.
+
+\paragraph{Email Service}
+L'Email Service est chargé de l'envoi des notifications par courrier électronique aux utilisateurs. Il intervient notamment lors de la création d'un compte, de la vérification de l'adresse électronique, de la réinitialisation du mot de passe ainsi que pour notifier l'utilisateur de la disponibilité des rapports d'audit.
+
+\paragraph{RAG Service}
+Le RAG Service est responsable de l'assistant intelligent intégré à la plateforme. Il indexe les rapports d'audit générés, les découpe en sections et les transforme en représentations vectorielles stockées dans une base de données vectorielle.
+
+\subsection{Frontend}
+
+Le frontend de Trustify a été développé avec le framework Next.js, offrant une interface web moderne, réactive et performante. Il constitue le point d'interaction entre l'utilisateur et les différents microservices de la plateforme.
+
+\subsubsection{Interfaces}
+
+Les interfaces de Trustify ont été conçues dans le but d'offrir une expérience utilisateur simple, intuitive et ergonomique. Elles permettent notamment l'authentification des utilisateurs, la consultation des dépôts GitHub accessibles, le lancement d'une nouvelle analyse technique, le suivi de l'état d'avancement des analyses et la consultation des rapports générés.
+
+\subsubsection{Composants}
+
+Afin de faciliter la maintenance et l'évolution de l'application, le frontend a été développé selon une architecture modulaire reposant sur des composants réutilisables. Parmi les principaux composants développés figurent les éléments de navigation, les formulaires d'authentification, les tableaux d'affichage, les composants d'indicateurs et les boîtes de dialogue.
+
+\section{API et communication}
+\label{sec:api-comm}
+
+La plateforme Trustify repose sur une architecture distribuée composée de plusieurs microservices. Afin d'assurer une communication fluide entre les différents composants, deux mécanismes complémentaires ont été mis en œuvre: les API REST et RabbitMQ.
+
+\subsection{Endpoints REST}
+
+Les échanges synchrones au sein de la plateforme sont réalisés à l'aide d'API REST. L'API Gateway joue le rôle de point d'entrée unique et expose les principaux endpoints permettant aux utilisateurs d'interagir avec les différents services de la plateforme.
+
+Le tableau suivant présente quelques endpoints représentatifs utilisés au cours du fonctionnement de Trustify.
+
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{1.28}
+  \begin{tabularx}{0.80\textwidth}{>{\bfseries\arraybackslash}p{3.2cm}p{3cm}X}
+    \toprule
+    \rowcolor{ENIADBlue!12}
+    Méthode & Endpoint & Description \\
+    \midrule
+    POST & /auth/login & Authentification de l'utilisateur via GitHub. \\
+    GET & /repositories & Récupération de la liste des dépôts GitHub accessibles. \\
+    POST & /analysis & Lancement d'une nouvelle analyse technique. \\
+    GET & /analysis/{id} & Consultation de l'état d'avancement d'une analyse. \\
+    GET & /reports/{id} & Consultation ou téléchargement d'un rapport d'audit. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Endpoints REST principaux de Trustify}
+  \label{tab:endpoints}
+\end{table}
+
+\subsection{Échanges JSON}
+
+Les données échangées entre les différents composants de la plateforme sont représentées au format JSON (JavaScript Object Notation). Ce format léger et largement adopté facilite les échanges de données entre le frontend, l'API Gateway et les microservices.
+
+\subsection{Communication asynchrone avec RabbitMQ}
+
+En complément des échanges synchrones réalisés via les API REST, la plateforme Trustify utilise RabbitMQ comme système de communication asynchrone entre les différents microservices. Lorsqu'un utilisateur lance une nouvelle analyse, l'Ingestion Service publie un message contenant les informations nécessaires au traitement du dépôt GitHub. Les microservices Code Quality Service et Security Service consomment ensuite ce message de manière indépendante afin d'effectuer leurs analyses respectives.
+
+\section{Processus d'analyse automatisée}
+\label{sec:processus-analyse}
+
+Le processus d'analyse automatisée constitue le cœur de fonctionnement de la plateforme Trustify. Il regroupe l'ensemble des opérations réalisées automatiquement après le lancement d'une analyse par un utilisateur.
+
+\subsection{Récupération du dépôt GitHub}
+
+La première étape consiste à récupérer le dépôt GitHub choisi par l'utilisateur. Après son authentification via GitHub OAuth, l'utilisateur accorde à la plateforme l'autorisation d'accéder à ses dépôts GitHub.
+
+Une fois le dépôt sélectionné, la requête est transmise à l'API Gateway, qui la redirige vers l'Ingestion Service. Ce dernier utilise la GitHub App afin de générer un jeton d'accès temporaire autorisant uniquement les opérations nécessaires au clonage du dépôt.
+
+\subsection{Analyse du code}
+
+Après la récupération du dépôt, les analyses techniques sont lancées automatiquement. Le Code Quality Service exécute une analyse statique du projet en utilisant SonarQube. En parallèle, le Security Service réalise une analyse de sécurité.
+
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item bugs détectés dans le code;
+  \item vulnérabilités connues;
+  \item code smells indiquant de mauvaises pratiques de développement;
+  \item duplications de code;
+  \item complexité cyclomatique;
+  \item indicateurs de maintenabilité.
+\end{itemize}
+
+Une fois les analyses terminées, chaque microservice transmet ses résultats au Report Service par l'intermédiaire de RabbitMQ.
+
+\subsection{Génération du rapport}
+
+Lorsque toutes les analyses sont terminées, le Report Service centralise les résultats produits par les différents microservices. Ces informations sont ensuite transmises à Gemini API, qui est utilisée pour produire une synthèse intelligente des résultats. Le rapport généré est ensuite enregistré dans Cloudflare R2, où il peut être consulté ou téléchargé par l'utilisateur.
+
+\section{Sécurité du système}
+\label{sec:securite-systeme}
+
+La sécurité constitue un élément fondamental de la plateforme Trustify. En effet, celle-ci manipule des dépôts GitHub pouvant contenir du code propriétaire, des informations confidentielles ainsi que des données sensibles appartenant aux utilisateurs ou aux entreprises.
+
+\subsection{Accès aux dépôts privés}
+
+La plateforme utilise le protocole GitHub OAuth. Lorsqu'un utilisateur souhaite se connecter, il est automatiquement redirigé vers la page officielle d'authentification de GitHub. Après avoir saisi ses identifiants, il autorise explicitement la plateforme à accéder à certaines ressources de son compte.
+
+Une fois l'utilisateur authentifié, la plateforme utilise une GitHub App afin d'accéder aux dépôts privés. Cette application génère un Installation Token temporaire associé uniquement au dépôt concerné.
+
+\subsection{Protection des données}
+
+\paragraph{Authentification et gestion des sessions}
+Après son authentification, chaque utilisateur reçoit un JSON Web Token (JWT) permettant de sécuriser les échanges avec le serveur.
+
+\paragraph{Protection des informations sensibles}
+Les informations sensibles telles que les clés d'API Gemini, les identifiants des bases de données, les secrets JWT ou encore les paramètres de connexion RabbitMQ ne sont jamais enregistrées directement dans le code source.
+
+\paragraph{Isolation des microservices}
+La plateforme repose sur une architecture basée sur les microservices, chacun étant exécuté dans son propre conteneur Docker. Cette isolation présente plusieurs avantages: séparation des responsabilités, limitation de l'impact d'une éventuelle défaillance, amélioration de la sécurité globale et facilité de maintenance.
+
+\paragraph{Sécurisation des communications}
+Les échanges synchrones entre les composants sont réalisés via des API REST, tandis que les traitements asynchrones utilisent RabbitMQ. L'API Gateway joue un rôle central dans cette architecture puisqu'elle constitue l'unique point d'entrée vers les microservices.
+
+\paragraph{Protection des données stockées}
+Les informations relatives aux utilisateurs, aux analyses et aux rapports sont enregistrées dans une base de données PostgreSQL. Les rapports PDF générés sont ensuite stockés dans Cloudflare R2.
+
+\subsection{Synthèse des mécanismes de sécurité}
+
+Le tableau suivant récapitule les principaux mécanismes de sécurité intégrés dans la plateforme Trustify.
+
+\begin{table}[H]
+  \centering
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabularx}{0.86\textwidth}{>{\bfseries\arraybackslash}p{4.2cm}X}
+    \toprule
+    \rowcolor{ENIADBlue!12}
+    Mécanisme & Objectif \\
+    \midrule
+    GitHub OAuth & Authentifier les utilisateurs de manière sécurisée. \\
+    GitHub App & Accéder aux dépôts privés avec des permissions limitées. \\
+    Installation Token & Fournir un accès temporaire et sécurisé aux dépôts GitHub. \\
+    JWT & Sécuriser les sessions utilisateurs et les appels API. \\
+    Variables d'environnement & Protéger les clés API et les paramètres sensibles. \\
+    Docker & Isoler les microservices et limiter les risques de propagation. \\
+    API Gateway & Centraliser l'authentification et contrôler les accès aux services. \\
+    RabbitMQ & Assurer une communication asynchrone fiable entre les microservices. \\
+    PostgreSQL & Stocker de manière sécurisée les données de la plateforme. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Mécanismes de sécurité intégrés dans la plateforme Trustify}
+  \label{tab:securite}
+\end{table}
+
+Au terme de ce chapitre, les différentes étapes de la réalisation et de l'implémentation de la plateforme Trustify ont été présentées. Les principaux mécanismes de sécurité mis en place pour protéger les dépôts privés, les échanges entre les services et les données manipulées par la plateforme ont également été détaillés.
+
+\clearpage

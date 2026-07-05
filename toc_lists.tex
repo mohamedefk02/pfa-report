@@ -1,0 +1,52 @@
+% ============================================================
+%  TABLES AUTOMATIQUES (TOC, LOF, LOT, ABBREVIATIONS)
+% ============================================================
+%  All navigation lists — included by main.tex
+%  Contains: Table of contents, list of figures, list of tables,
+%           list of abbreviations (compile twice to resolve refs)
+% ============================================================
+
+% ── Table des matières ─────────────────────────────────────
+\renewcommand{\contentsname}{Sommaire}
+\tableofcontents
+\clearpage
+
+% ── Liste des figures ──────────────────────────────────────
+\renewcommand{\listfigurename}{Liste des figures}
+\listoffigures
+\clearpage
+
+% ── Liste des tableaux ─────────────────────────────────────
+\renewcommand{\listtablename}{Liste des tableaux}
+\listoftables
+\clearpage
+
+
+% ── Liste des abréviations ─────────────────────────────────
+\chapter*{Liste d'abréviations}
+\addcontentsline{toc}{chapter}{Liste d'abréviations}
+\markboth{Liste d'abréviations}{Liste d'abréviations}
+
+\vspace{1em} % Adds some space before the table
+
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{3.5cm}l@{}}
+  \textbf{API}     & Application Programming Interface \\
+  \textbf{CI/CD}   & Intégration et déploiement continus \\
+  \textbf{ENIAD}   & École Nationale de l'Intelligence Artificielle et du Digital \\
+  \textbf{HTTP}    & Hypertext Transfer Protocol \\
+  \textbf{IA}      & Intelligence Artificielle \\
+  \textbf{JSON}    & JavaScript Object Notation \\
+  \textbf{JWT}     & JSON Web Token \\
+  \textbf{LLM}     & Large Language Model (Modèle de langage de grande taille) \\
+  \textbf{OAuth}   & Open Authorization \\
+  \textbf{PDF}     & Portable Document Format \\
+  \textbf{RAG}     & Retrieval-Augmented Generation \\
+  \textbf{REST}    & Representational State Transfer \\
+  \textbf{SAST}    & Static Application Security Testing  \\
+  \textbf{SCA}     & Software Composition Analysis \\
+  \textbf{SGBD}    & Système de Gestion de Base de Données \\
+  \textbf{SQL}     & Structured Query Language \\
+  \textbf{UI}      & User Interface\\
+  \textbf{UML}     & Unified Modeling Language \\
+\end{tabular}

@@ -1,0 +1,254 @@
+% ============================================================
+%  CHAPITRE 4
+% ============================================================
+
+\chapter{Présentation et validation de la solution}
+
+Ce chapitre présente la plateforme développée et met en évidence les principales interfaces de la solution, le parcours utilisateur, les tests réalisés ainsi que les résultats obtenus. Il se termine par une discussion des points forts et des limites de Trustify.
+
+\section{Présentation de la plateforme}
+\label{sec:presentation-plateforme}
+
+\subsection{Interface utilisateur}
+
+La plateforme dispose d'une interface web intuitive permettant aux utilisateurs de réaliser l'ensemble du processus d'analyse de code. Elle offre un accès simple aux différentes fonctionnalités, depuis l'authentification jusqu'à la consultation des rapports générés.
+
+\subsubsection{Authentification}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Connexion}
+  La Figure~\ref{fig:login} présente l'interface de connexion de la plateforme. Cette interface permet aux utilisateurs de s'authentifier à l'aide de leur adresse e-mail et de leur mot de passe afin d'accéder aux différentes fonctionnalités.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.42\textwidth]{images/image25.png}
+    \captionof{figure}{Page de connexion}
+    \label{fig:login}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Inscription}
+  La Figure~\ref{fig:signup} illustre l'interface d'inscription. Cette page permet aux nouveaux utilisateurs de créer un compte en renseignant les informations requises avant de procéder à la vérification de leur adresse e-mail.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.42\textwidth]{images/image26.png}
+    \captionof{figure}{Page d'inscription}
+    \label{fig:signup}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Tableau de bord}
+  Comme le montre la Figure~\ref{fig:dashboard}, le tableau de bord constitue l'interface principale de la plateforme. Il offre une vue d'ensemble des analyses réalisées, des statistiques disponibles ainsi qu'un accès rapide aux principales fonctionnalités.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{images/image27.png}
+    \captionof{figure}{Page de tableau de bord}
+    \label{fig:dashboard}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.48\textwidth}
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/image28.png}
+    \caption{Notifications}
+    \label{fig:notifications}
+  \end{minipage}
+  \hfill
+  \begin{minipage}{0.48\textwidth}
+    \centering
+    \includegraphics[width=0.9\textwidth]{images/image29.png}
+    \caption{Paramètres}
+    \label{fig:settings}
+  \end{minipage}
+\end{figure}
+
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.42\textwidth]{images/image30.png}
+  \caption{Profile}
+  \label{fig:profile}
+\end{figure}
+
+\subsubsection{Lancement d'une analyse}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Analyse d'un dépôt GitHub public}
+  La Figure~\ref{fig:scan-public} présente l'interface permettant de lancer une analyse à partir d'un dépôt GitHub public.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{images/image31.png}
+    \captionof{figure}{Page d'analyse d'un dépôt GitHub public}
+    \label{fig:scan-public}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Analyse d'un dépôt GitHub privé}
+  La Figure~\ref{fig:scan-private} illustre le lancement d'une analyse sur un dépôt GitHub privé.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{images/image32.png}
+    \captionof{figure}{Page d'analyse d'un dépôt GitHub privé}
+    \label{fig:scan-private}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Liste des rapports}
+  La Figure~\ref{fig:reports-list} présente l'interface de la liste des rapports générés par la plateforme.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{images/image33.png}
+    \captionof{figure}{Page de liste des rapports}
+    \label{fig:reports-list}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Détail d'un rapport}
+  La Figure~\ref{fig:report-detail} illustre la page de détail d'un rapport d'analyse.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{images/image34.png}
+    \captionof{figure}{Page de détail d'un rapport}
+    \label{fig:report-detail}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Assistant intelligent}
+  La Figure~\ref{fig:assistant} présente l'assistant intelligent intégré à la plateforme.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{images/image35.png}
+    \captionof{figure}{Page de l'assistant intelligent}
+    \label{fig:assistant}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\noindent
+\begin{minipage}{\textwidth}
+  \paragraph{Documentation}
+  La Figure~\ref{fig:docs} présente la page de documentation de la plateforme.
+  \vspace{0.8em}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{images/image36.png}
+    \captionof{figure}{Page de documentation}
+    \label{fig:docs}
+  \end{center}
+\end{minipage}
+\vspace{1.5em}
+
+\subsection{Parcours utilisateur}
+\label{sec:parcours-utilisateur}
+
+Le parcours utilisateur de la plateforme a été conçu afin d'offrir une expérience simple et intuitive, depuis l'authentification jusqu'à la consultation des résultats d'analyse, comme l'illustre la Figure~\ref{fig:workflow}.
+
+Dans un premier temps, l'utilisateur crée un compte ou se connecte à la plateforme. Une fois authentifié, il accède au tableau de bord, à partir duquel il peut lancer une nouvelle analyse de code.
+
+Selon ses besoins, il sélectionne un dépôt GitHub public ou privé, puis configure les paramètres nécessaires avant de démarrer l'analyse. La plateforme exécute alors automatiquement les différentes étapes du processus et génère un rapport détaillé regroupant les résultats obtenus.
+
+Une fois l'analyse terminée, l'utilisateur peut consulter la liste des rapports disponibles, accéder au détail d'un rapport afin d'examiner les indicateurs de qualité et de sécurité, puis utiliser l'assistant intelligent pour obtenir des explications ou des informations complémentaires sur les résultats.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/workflow.png}
+  \caption{Parcours utilisateur de la plateforme}
+  \label{fig:workflow}
+\end{figure}
+\clearpage
+\section{Tests et validation}
+\label{sec:tests-validation}
+
+\subsection{Stratégie de test}
+
+Afin de garantir la fiabilité et le bon fonctionnement de la plateforme, plusieurs méthodes de test et de validation ont été mises en œuvre. Des tests automatisés ont été développés sur les principaux microservices afin de vérifier le fonctionnement des modules d'authentification, d'ingestion des dépôts, de génération des rapports, d'analyse de code et de l'assistant intelligent.
+
+Parmi les différentes suites de tests implémentées, les tests du service de synthèse des rapports ont été retenus pour illustrer la stratégie de validation, car ils permettent de vérifier le comportement de l'une des fonctionnalités centrales de la plateforme dans plusieurs scénarios d'exécution.
+
+La suite de tests SynthesisServiceTests a été exécutée avec succès et confirme le bon fonctionnement du service de génération des rapports. La Figure~\ref{fig:mvn-tests} illustre l'exécution réussie de ces tests automatisés au sein du service \texttt{report-service} via Maven.
+
+Comme le montre cette capture d'écran de la console, l'exécution de la commande \texttt{mvn test} lance 33 cas de test automatisés avec zéro échec ou erreur. Ces tests se composent de :
+\begin{enumerate}
+  \item \textbf{Tests unitaires (Unit Tests)} : Ils valident les calculs, la génération de jetons et les compilateurs de documents PDF en isolation complète grâce à la simulation des dépendances (via Mockito).
+  \item \textbf{Tests d'intégration (Integration Tests)} : Tels que le chargement du contexte applicatif et les contrôleurs web, ils vérifient la configuration de Spring Boot et s'assurent que les points de terminaison de l'API acheminent et valident correctement les requêtes.
+\end{enumerate}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/unit_test.jpeg}
+  \caption{Exécution réussie des tests automatisés dans report-service via Maven}
+  \label{fig:mvn-tests}
+\end{figure}
+
+En complément des tests automatisés, des tests d'intégration ont été réalisés à l'aide de Postman pour valider le comportement des points de terminaison REST de la plateforme. Ces tests permettent de vérifier la communication et les règles d'accès de l'API Gateway et des services sous-jacents dans différents contextes :
+\begin{itemize}
+  \item La Figure~\ref{fig:postman-public} présente l'appel de l'API pour lancer l'analyse d'un dépôt public.
+  \item La Figure~\ref{fig:postman-private} montre l'analyse d'un dépôt privé nécessitant une authentification appropriée.
+  \item La Figure~\ref{fig:postman-no-auth} illustre le rejet d'une requête d'analyse non autorisée (sans jeton d'authentification valide).
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/public.jpeg}
+  \caption{Test de l'API d'analyse d'un dépôt public sur Postman}
+  \label{fig:postman-public}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/private.jpeg}
+  \caption{Test de l'API d'analyse d'un dépôt privé sur Postman}
+  \label{fig:postman-private}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/scan_no_auth.jpeg}
+  \caption{Test de l'API d'analyse sans authentification sur Postman}
+  \label{fig:postman-no-auth}
+\end{figure}
+
+\subsection{Résultats obtenus}
+
+Les différents tests réalisés ont permis de confirmer le bon fonctionnement des principales fonctionnalités de la plateforme. Les utilisateurs peuvent s'authentifier, sélectionner un dépôt GitHub, lancer une analyse et consulter les rapports générés.
+
+Par ailleurs, l'assistant intelligent permet d'interroger les rapports générés afin d'obtenir des explications complémentaires et de répondre aux questions des utilisateurs.
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Points forts}
+
+La plateforme présente plusieurs atouts qui répondent aux objectifs définis au début du projet. Son architecture basée sur des microservices favorise la modularité, la maintenance et l'évolution du système. L'automatisation du processus d'analyse permet de réduire les interventions manuelles tout en accélérant la génération des rapports.
+
+L'intégration avec GitHub facilite l'analyse des projets, tandis que l'utilisation d'outils spécialisés permet de produire des rapports détaillés sur la qualité et la sécurité du code. Enfin, l'assistant intelligent améliore l'exploitation des résultats en permettant aux utilisateurs d'obtenir rapidement des explications et des recommandations adaptées.
+
+\subsection{Limites}
+
+Malgré ses performances, la plateforme présente certaines limites. Certaines fonctionnalités proposées dans l'interface ne sont pas encore totalement exploitées par le pipeline d'analyse actuel. De plus, son fonctionnement dépend de plusieurs services externes, tels que GitHub, SonarQube, RabbitMQ et les services d'intelligence artificielle, ce qui peut affecter son utilisation en cas d'indisponibilité de ces services.
+
+Par ailleurs, les tests automatisés concernent principalement les services backend, tandis que la validation de l'interface utilisateur repose essentiellement sur des tests manuels. Enfin, l'assistant intelligent nécessite que les rapports aient été préalablement générés et indexés afin de pouvoir fournir des réponses pertinentes.
+
+\clearpage

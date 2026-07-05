@@ -1,0 +1,290 @@
+\relax 
+\providecommand \babel@aux [2]{\global \let \babel@toc \@gobbletwo }
+\@nameuse{bbl@beforestart}
+\catcode `:\active 
+\catcode `;\active 
+\catcode `!\active 
+\catcode `?\active 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\bibstyle{biblatex}
+\bibdata{main-blx,references}
+\citation{biblatex-control}
+\abx@aux@refcontext{none/global//global/global/global}
+\babel@aux{french}{}
+\pgfsyspdfmark {pgfid1}{6749099}{49932859}
+\@writefile{toc}{\contentsline {chapter}{Remerciements}{i}{chapter*.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Resume}{ii}{chapter*.2}\protected@file@percent }
+\babel@aux{english}{}
+\@writefile{toc}{\contentsline {chapter}{Abstract}{iii}{chapter*.3}\protected@file@percent }
+\babel@aux{french}{}
+\@writefile{toc}{\contentsline {chapter}{Abstract in Arabic}{iv}{chapter*.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Liste d'abréviations}{1}{chapter*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Introduction Générale}{2}{chapter*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {1}Contexte du projet}{3}{chapter.1}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {1.1}Présentation du projet}{3}{section.1.1}\protected@file@percent }
+\newlabel{sec:contexte}{{1.1}{3}{Présentation du projet}{section.1.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.2}Description générale de la plateforme}{3}{section.1.2}\protected@file@percent }
+\newlabel{sec:description}{{1.2}{3}{Description générale de la plateforme}{section.1.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.3}Objectifs du projet}{4}{section.1.3}\protected@file@percent }
+\newlabel{sec:objectifs}{{1.3}{4}{Objectifs du projet}{section.1.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.4}Problématique}{4}{section.1.4}\protected@file@percent }
+\newlabel{sec:problematique}{{1.4}{4}{Problématique}{section.1.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.4.1}Limites des audits techniques traditionnels}{4}{subsection.1.4.1}\protected@file@percent }
+\citation{sonarqube-doc}
+\abx@aux@cite{0}{sonarqube-doc}
+\abx@aux@segm{0}{0}{sonarqube-doc}
+\citation{codacy-doc}
+\abx@aux@cite{0}{codacy-doc}
+\abx@aux@segm{0}{0}{codacy-doc}
+\citation{github-advanced-security-doc}
+\abx@aux@cite{0}{github-advanced-security-doc}
+\abx@aux@segm{0}{0}{github-advanced-security-doc}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.4.2}Contraintes et défis des audits techniques traditionnels}{5}{subsection.1.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.5}Étude de l'existant}{5}{section.1.5}\protected@file@percent }
+\newlabel{sec:existant}{{1.5}{5}{Étude de l'existant}{section.1.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.5.1}SonarQube}{5}{subsection.1.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.5.2}Codacy}{5}{subsection.1.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.5.3}GitHub Advanced Security}{6}{subsection.1.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.5.4}Analyse comparative}{6}{subsection.1.5.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Comparaison des principales solutions d'audit logiciel}}{7}{table.caption.7}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:comparatif}{{1}{7}{Comparaison des principales solutions d'audit logiciel}{table.caption.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.6}Solution proposée}{7}{section.1.6}\protected@file@percent }
+\newlabel{sec:solution}{{1.6}{7}{Solution proposée}{section.1.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.6.1}Principe de la plateforme}{7}{subsection.1.6.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.6.2}Valeur ajoutée}{8}{subsection.1.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.6.3}Cas d'utilisation}{8}{subsection.1.6.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {2}Conception et modélisation du système}{9}{chapter.2}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {2.1}Spécifications fonctionnelles}{9}{section.2.1}\protected@file@percent }
+\newlabel{sec:spec-fonct}{{2.1}{9}{Spécifications fonctionnelles}{section.2.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}Gestion des utilisateurs}{9}{subsection.2.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}Analyse des dépôts GitHub}{10}{subsection.2.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.3}Analyse de la qualité du code}{10}{subsection.2.1.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.4}Analyse de la sécurité}{10}{subsection.2.1.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.5}Génération et consultation des rapports}{11}{subsection.2.1.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.6}Assistant intelligent basé sur le système RAG}{11}{subsection.2.1.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.2}Spécifications non fonctionnelles}{11}{section.2.2}\protected@file@percent }
+\newlabel{sec:spec-non-fonct}{{2.2}{11}{Spécifications non fonctionnelles}{section.2.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.1}Performance}{12}{subsection.2.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.2}Sécurité}{12}{subsection.2.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.3}Scalabilité}{12}{subsection.2.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.4}Disponibilité}{12}{subsection.2.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.5}Maintenabilité}{13}{subsection.2.2.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.3}Modélisation UML}{13}{section.2.3}\protected@file@percent }
+\newlabel{sec:uml}{{2.3}{13}{Modélisation UML}{section.2.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.1}Diagramme de cas d'utilisation}{13}{subsection.2.3.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Diagramme de cas d'utilisation}}{14}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:uml-usecase}{{1}{14}{Diagramme de cas d'utilisation}{figure.caption.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.2}Diagramme de classes}{14}{subsection.2.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Diagramme de classes}}{15}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:uml-classes}{{2}{15}{Diagramme de classes}{figure.caption.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.3}Diagramme de séquence}{15}{subsection.2.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Diagramme de séquence de l'authentification}{15}{subsubsection*.10}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Diagramme de séquence de l'authentification}}{16}{figure.caption.11}\protected@file@percent }
+\newlabel{fig:seq-auth}{{3}{16}{Diagramme de séquence de l'authentification}{figure.caption.11}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Diagramme de séquence du processus d'analyse d'un dépôt GitHub}{16}{subsubsection*.12}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Diagramme de séquence du processus d'analyse d'un dépôt GitHub}}{17}{figure.caption.13}\protected@file@percent }
+\newlabel{fig:seq-analysis}{{4}{17}{Diagramme de séquence du processus d'analyse d'un dépôt GitHub}{figure.caption.13}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Diagramme de séquence du système RAG}{17}{subsubsection*.14}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Diagramme de séquence du système RAG}}{18}{figure.caption.15}\protected@file@percent }
+\newlabel{fig:seq-rag}{{5}{18}{Diagramme de séquence du système RAG}{figure.caption.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.4}Diagramme d'activité}{18}{subsection.2.3.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Diagramme d'activité d'inscription}}{19}{figure.caption.16}\protected@file@percent }
+\newlabel{fig:uml-activity}{{6}{19}{Diagramme d'activité d'inscription}{figure.caption.16}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Diagramme d'activité d'analyse de dépôt}}{20}{figure.caption.17}\protected@file@percent }
+\newlabel{fig:uml-activity-analysis}{{7}{20}{Diagramme d'activité d'analyse de dépôt}{figure.caption.17}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.4}Architecture du système}{20}{section.2.4}\protected@file@percent }
+\newlabel{sec:archi}{{2.4}{20}{Architecture du système}{section.2.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.1}Architecture globale}{22}{subsection.2.4.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Architecture globale de Trustify}}{22}{figure.caption.18}\protected@file@percent }
+\newlabel{fig:archi-globale}{{8}{22}{Architecture globale de Trustify}{figure.caption.18}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.2}Description des composants}{23}{subsection.2.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.3}Flux de données}{23}{subsection.2.4.3}\protected@file@percent }
+\citation{docker-doc}
+\abx@aux@cite{0}{docker-doc}
+\abx@aux@segm{0}{0}{docker-doc}
+\citation{postgres-doc}
+\abx@aux@cite{0}{postgres-doc}
+\abx@aux@segm{0}{0}{postgres-doc}
+\citation{flyway-doc}
+\abx@aux@cite{0}{flyway-doc}
+\abx@aux@segm{0}{0}{flyway-doc}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.4}Liste du flux}{24}{subsection.2.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.5}Technologies utilisées}{24}{subsection.2.4.5}\protected@file@percent }
+\citation{rabbitmq-doc}
+\abx@aux@cite{0}{rabbitmq-doc}
+\abx@aux@segm{0}{0}{rabbitmq-doc}
+\citation{springboot-doc}
+\abx@aux@cite{0}{springboot-doc}
+\abx@aux@segm{0}{0}{springboot-doc}
+\citation{python-doc}
+\abx@aux@cite{0}{python-doc}
+\abx@aux@segm{0}{0}{python-doc}
+\citation{nextjs-doc}
+\abx@aux@cite{0}{nextjs-doc}
+\abx@aux@segm{0}{0}{nextjs-doc}
+\citation{gemini-doc}
+\abx@aux@cite{0}{gemini-doc}
+\abx@aux@segm{0}{0}{gemini-doc}
+\citation{cloudflare-r2-doc}
+\abx@aux@cite{0}{cloudflare-r2-doc}
+\abx@aux@segm{0}{0}{cloudflare-r2-doc}
+\citation{rest-doc}
+\abx@aux@cite{0}{rest-doc}
+\abx@aux@segm{0}{0}{rest-doc}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.6}Justification des choix architecturaux}{26}{subsection.2.4.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Justification des choix technologiques de la plateforme Trustify}}{27}{table.caption.19}\protected@file@percent }
+\newlabel{tab:tech-choices}{{2}{27}{Justification des choix technologiques de la plateforme Trustify}{table.caption.19}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.5}Gestion du projet}{28}{section.2.5}\protected@file@percent }
+\newlabel{sec:gestion-projet}{{2.5}{28}{Gestion du projet}{section.2.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.5.1}Méthodologie Agile / Scrum}{28}{subsection.2.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.5.2}Organisation du travail (Trello)}{28}{subsection.2.5.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Tableau Trello utilisé pour le suivi de l'avancement du projet}}{28}{figure.caption.20}\protected@file@percent }
+\newlabel{fig:trello-board}{{9}{28}{Tableau Trello utilisé pour le suivi de l'avancement du projet}{figure.caption.20}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Organisation du projet sur Trello}}{29}{figure.caption.21}\protected@file@percent }
+\newlabel{fig:trello-organization}{{10}{29}{Organisation du projet sur Trello}{figure.caption.21}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.5.3}Planning du projet (Diagramme de Gantt)}{29}{subsection.2.5.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Diagramme de Gantt illustrant le planning de réalisation du projet Trustify}}{29}{figure.caption.22}\protected@file@percent }
+\newlabel{fig:gantt}{{11}{29}{Diagramme de Gantt illustrant le planning de réalisation du projet Trustify}{figure.caption.22}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {3}Réalisation et implémentation}{31}{chapter.3}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {3.1}Environnement de développement}{31}{section.3.1}\protected@file@percent }
+\newlabel{sec:env-dev}{{3.1}{31}{Environnement de développement}{section.3.1}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Environnement logiciel utilisé pour la réalisation de Trustify}}{32}{table.caption.23}\protected@file@percent }
+\newlabel{tab:env-dev}{{3}{32}{Environnement logiciel utilisé pour la réalisation de Trustify}{table.caption.23}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.2}Implémentation du système}{32}{section.3.2}\protected@file@percent }
+\newlabel{sec:impl-systeme}{{3.2}{32}{Implémentation du système}{section.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2.1}Backend}{32}{subsection.3.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Architecture backend}{33}{subsubsection*.24}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Services métier}{33}{subsubsection*.25}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{API Gateway}{33}{paragraph*.26}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Ingestion Service}{33}{paragraph*.27}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Code Quality Service}{33}{paragraph*.28}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Security Service}{33}{paragraph*.29}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Report Service}{33}{paragraph*.30}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Email Service}{33}{paragraph*.31}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{RAG Service}{33}{paragraph*.32}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2.2}Frontend}{34}{subsection.3.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Interfaces}{34}{subsubsection*.33}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Composants}{34}{subsubsection*.34}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.3}API et communication}{34}{section.3.3}\protected@file@percent }
+\newlabel{sec:api-comm}{{3.3}{34}{API et communication}{section.3.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3.1}Endpoints REST}{34}{subsection.3.3.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Endpoints REST principaux de Trustify}}{35}{table.caption.35}\protected@file@percent }
+\newlabel{tab:endpoints}{{4}{35}{Endpoints REST principaux de Trustify}{table.caption.35}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3.2}Échanges JSON}{35}{subsection.3.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3.3}Communication asynchrone avec RabbitMQ}{35}{subsection.3.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.4}Processus d'analyse automatisée}{35}{section.3.4}\protected@file@percent }
+\newlabel{sec:processus-analyse}{{3.4}{35}{Processus d'analyse automatisée}{section.3.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4.1}Récupération du dépôt GitHub}{36}{subsection.3.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4.2}Analyse du code}{36}{subsection.3.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4.3}Génération du rapport}{36}{subsection.3.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.5}Sécurité du système}{36}{section.3.5}\protected@file@percent }
+\newlabel{sec:securite-systeme}{{3.5}{36}{Sécurité du système}{section.3.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.1}Accès aux dépôts privés}{37}{subsection.3.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.2}Protection des données}{37}{subsection.3.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Authentification et gestion des sessions}{37}{paragraph*.36}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Protection des informations sensibles}{37}{paragraph*.37}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Isolation des microservices}{37}{paragraph*.38}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Sécurisation des communications}{37}{paragraph*.39}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Protection des données stockées}{37}{paragraph*.40}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.3}Synthèse des mécanismes de sécurité}{37}{subsection.3.5.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Mécanismes de sécurité intégrés dans la plateforme Trustify}}{38}{table.caption.41}\protected@file@percent }
+\newlabel{tab:securite}{{5}{38}{Mécanismes de sécurité intégrés dans la plateforme Trustify}{table.caption.41}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {4}Présentation et validation de la solution}{39}{chapter.4}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\@writefile{toc}{\contentsline {section}{\numberline {4.1}Présentation de la plateforme}{39}{section.4.1}\protected@file@percent }
+\newlabel{sec:presentation-plateforme}{{4.1}{39}{Présentation de la plateforme}{section.4.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1.1}Interface utilisateur}{39}{subsection.4.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Authentification}{40}{subsubsection*.42}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Connexion}{40}{paragraph*.43}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Page de connexion}}{40}{figure.4.12}\protected@file@percent }
+\newlabel{fig:login}{{12}{40}{Page de connexion}{figure.4.12}{}}
+\@writefile{toc}{\contentsline {paragraph}{Inscription}{40}{paragraph*.44}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces Page d'inscription}}{40}{figure.4.13}\protected@file@percent }
+\newlabel{fig:signup}{{13}{40}{Page d'inscription}{figure.4.13}{}}
+\@writefile{toc}{\contentsline {paragraph}{Tableau de bord}{41}{paragraph*.45}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {14}{\ignorespaces Page de tableau de bord}}{41}{figure.4.14}\protected@file@percent }
+\newlabel{fig:dashboard}{{14}{41}{Page de tableau de bord}{figure.4.14}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {15}{\ignorespaces Notifications}}{41}{figure.caption.46}\protected@file@percent }
+\newlabel{fig:notifications}{{15}{41}{Notifications}{figure.caption.46}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {16}{\ignorespaces Paramètres}}{41}{figure.caption.46}\protected@file@percent }
+\newlabel{fig:settings}{{16}{41}{Paramètres}{figure.caption.46}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {17}{\ignorespaces Profile}}{42}{figure.caption.47}\protected@file@percent }
+\newlabel{fig:profile}{{17}{42}{Profile}{figure.caption.47}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Lancement d'une analyse}{42}{subsubsection*.48}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Analyse d'un dépôt GitHub public}{42}{paragraph*.49}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {18}{\ignorespaces Page d'analyse d'un dépôt GitHub public}}{42}{figure.4.18}\protected@file@percent }
+\newlabel{fig:scan-public}{{18}{42}{Page d'analyse d'un dépôt GitHub public}{figure.4.18}{}}
+\@writefile{toc}{\contentsline {paragraph}{Analyse d'un dépôt GitHub privé}{43}{paragraph*.50}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {19}{\ignorespaces Page d'analyse d'un dépôt GitHub privé}}{43}{figure.4.19}\protected@file@percent }
+\newlabel{fig:scan-private}{{19}{43}{Page d'analyse d'un dépôt GitHub privé}{figure.4.19}{}}
+\@writefile{toc}{\contentsline {paragraph}{Liste des rapports}{43}{paragraph*.51}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {20}{\ignorespaces Page de liste des rapports}}{43}{figure.4.20}\protected@file@percent }
+\newlabel{fig:reports-list}{{20}{43}{Page de liste des rapports}{figure.4.20}{}}
+\@writefile{toc}{\contentsline {paragraph}{Détail d'un rapport}{44}{paragraph*.52}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {21}{\ignorespaces Page de détail d'un rapport}}{44}{figure.4.21}\protected@file@percent }
+\newlabel{fig:report-detail}{{21}{44}{Page de détail d'un rapport}{figure.4.21}{}}
+\@writefile{toc}{\contentsline {paragraph}{Assistant intelligent}{44}{paragraph*.53}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {22}{\ignorespaces Page de l'assistant intelligent}}{44}{figure.4.22}\protected@file@percent }
+\newlabel{fig:assistant}{{22}{44}{Page de l'assistant intelligent}{figure.4.22}{}}
+\@writefile{toc}{\contentsline {paragraph}{Documentation}{45}{paragraph*.54}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {23}{\ignorespaces Page de documentation}}{45}{figure.4.23}\protected@file@percent }
+\newlabel{fig:docs}{{23}{45}{Page de documentation}{figure.4.23}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1.2}Parcours utilisateur}{45}{subsection.4.1.2}\protected@file@percent }
+\newlabel{sec:parcours-utilisateur}{{4.1.2}{45}{Parcours utilisateur}{subsection.4.1.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.2}Tests et validation}{45}{section.4.2}\protected@file@percent }
+\newlabel{sec:tests-validation}{{4.2}{45}{Tests et validation}{section.4.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.1}Stratégie de test}{45}{subsection.4.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.2}Résultats obtenus}{46}{subsection.4.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.3}Discussion}{46}{section.4.3}\protected@file@percent }
+\newlabel{sec:discussion}{{4.3}{46}{Discussion}{section.4.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.1}Points forts}{46}{subsection.4.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.2}Limites}{46}{subsection.4.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Conclusion Générale}{48}{chapter*.55}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {A}Documentation}{49}{appendix.A}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ann:documentation}{{A}{49}{Documentation}{appendix.A}{}}
+\abx@aux@nociteall
+\citation{*}
+\@writefile{toc}{\contentsline {chapter}{Bibliographie}{50}{appendix*.56}\protected@file@percent }
+\abx@aux@lbx@loadrequest{english}
+\abx@aux@read@bbl@mdfivesum{nohash}
+\abx@aux@defaultrefcontext{0}{sonarqube-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{codacy-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{github-advanced-security-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{docker-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{postgres-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{flyway-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{rabbitmq-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{springboot-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{python-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{nextjs-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{gemini-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{cloudflare-r2-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{rest-doc}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{github-oauth-doc}{none/global//global/global/global}
+\abx@aux@defaultlabelprefix{0}{sonarqube-doc}{}
+\abx@aux@defaultlabelprefix{0}{codacy-doc}{}
+\abx@aux@defaultlabelprefix{0}{github-advanced-security-doc}{}
+\abx@aux@defaultlabelprefix{0}{docker-doc}{}
+\abx@aux@defaultlabelprefix{0}{postgres-doc}{}
+\abx@aux@defaultlabelprefix{0}{flyway-doc}{}
+\abx@aux@defaultlabelprefix{0}{rabbitmq-doc}{}
+\abx@aux@defaultlabelprefix{0}{springboot-doc}{}
+\abx@aux@defaultlabelprefix{0}{python-doc}{}
+\abx@aux@defaultlabelprefix{0}{nextjs-doc}{}
+\abx@aux@defaultlabelprefix{0}{gemini-doc}{}
+\abx@aux@defaultlabelprefix{0}{cloudflare-r2-doc}{}
+\abx@aux@defaultlabelprefix{0}{rest-doc}{}
+\abx@aux@defaultlabelprefix{0}{github-oauth-doc}{}
+\gdef \@abspage@last{58}
