@@ -20,15 +20,15 @@ Enfin, nous adressons une pensée particulière à nos familles et à nos proche
 \addcontentsline{toc}{chapter}{Résumé}
 \markboth{Résumé}{Résumé}
 
-Dans un contexte où les projets logiciels gagnent en complexité et où les décisions d'investissement, d'acquisition ou d'intégration doivent être prises rapidement, l'audit technique constitue une étape essentielle pour évaluer la qualité, la sécurité et la maintenabilité d'un logiciel. Toutefois, les méthodes traditionnelles reposent principalement sur des analyses manuelles, longues, coûteuses et dépendantes de l'expertise des auditeurs.
+Dans un contexte où les projets logiciels gagnent en complexité et où les décisions d'investissement, d'acquisition ou d'intégration doivent être prises rapidement, la due diligence technique constitue une étape essentielle pour évaluer la qualité, la sécurité et la maintenabilité d'un logiciel. Toutefois, les approches d'audit traditionnelles reposent principalement sur des revues de code manuelles réalisées par des consultants experts : selon des données industrielles rapportées par KPMG, le coût moyen d'une due diligence technique pour une acquisition technologique débute autour de 50~000~\$ et peut nécessiter plusieurs semaines, voire plusieurs mois. Ce coût et ce délai sont souvent incompatibles avec le rythme auquel les décisions d'investissement et d'acquisition doivent être prises, en particulier pour les startups en phase précoce et les transactions de petite envergure.
 
-Ce projet a pour objectif de concevoir et de développer Trustify, une plateforme intelligente d'automatisation de la due diligence technique permettant d'analyser des dépôts GitHub publics et privés. La solution vise à fournir une évaluation fiable de la qualité du code et des risques de sécurité tout en générant automatiquement des rapports d'audit détaillés.
+Ce projet a pour objectif de concevoir et de développer Trustify, une plateforme qui automatise la due diligence technique en analysant des dépôts GitHub publics et privés, réduisant ce processus de plusieurs semaines à quelques minutes. La solution combine une analyse statique (SonarQube, Tree-sitter) avec des outils de scan de sécurité dédiés (Gitleaks pour la détection de secrets exposés, Anchore Grype pour les vulnérabilités des dépendances) afin d'évaluer la qualité du code et le risque de sécurité. Un choix de conception clé est que le score de santé (health score), le niveau de risque et la recommandation d'investissement qui en résultent sont calculés de manière déterministe à partir des données brutes d'analyse, plutôt que générés par un modèle de langage, garantissant ainsi des résultats reproductibles et auditables ; l'API Gemini n'intervient qu'en aval, pour transformer ces valeurs calculées en un rapport technique et investisseur clair et lisible. Les utilisateurs peuvent en outre interagir avec les rapports générés grâce à un assistant RAG (Retrieval-Augmented Generation) basé sur Qdrant, permettant de poser des questions en langage naturel avec des réponses citant leurs sources.
 
-La réalisation repose sur une architecture microservices. Le backend a été développé avec Spring Boot et Python, tandis que Next.js a été utilisé pour l'interface utilisateur. La communication entre les services s'appuie sur des API REST et RabbitMQ. SonarQube assure l'analyse statique du code, GitHub OAuth garantit un accès sécurisé aux dépôts privés et Gemini API permet de générer des synthèses intelligentes.
+L'implémentation repose sur une architecture microservices, chaque service étant déployé sous forme de conteneur Docker indépendant afin d'assurer l'isolation et de simplifier le déploiement. Le backend a été développé avec Spring Boot et Python, tandis que Next.js a été utilisé pour l'interface utilisateur. La communication entre les services s'appuie sur des API REST et RabbitMQ pour le traitement asynchrone. GitHub OAuth sécurise l'authentification des utilisateurs, tandis qu'une GitHub App dédiée gère l'accès autorisé aux dépôts privés pour l'analyse.
 
-Les résultats obtenus montrent que la plateforme automatise l'ensemble du processus d'audit technique, depuis la récupération sécurisée des dépôts jusqu'à la génération de rapports détaillés. L'architecture retenue offre une solution modulaire, évolutive et facilement maintenable, tout en réduisant considérablement le temps nécessaire à l'évaluation d'un projet logiciel.
+Les résultats montrent que la plateforme automatise les principales étapes du processus d'audit technique, depuis la récupération sécurisée du dépôt jusqu'au calcul déterministe du risque et à la génération du rapport, pour une fraction du coût et du temps d'un audit manuel traditionnel. L'architecture retenue offre une solution modulaire, évolutive et facilement maintenable, propice à des extensions futures.
 
-À l'avenir, la plateforme pourra être enrichie par l'intégration de nouveaux outils d'analyse, l'amélioration du système RAG, l'ajout de nouvelles métriques et la prise en charge d'autres plateformes d'hébergement de code source.
+Les perspectives futures incluent l'intégration d'outils d'analyse supplémentaires, l'amélioration des capacités de l'assistant RAG, l'ajout de nouvelles métriques de qualité et de sécurité, ainsi que la prise en charge d'autres plateformes d'hébergement de code source.
 
 \vspace{0.8em}
 \begin{tcolorbox}[
@@ -36,7 +36,7 @@ Les résultats obtenus montrent que la plateforme automatise l'ensemble du proce
   title={\textbf{Mots-clés}}, fonttitle=\bfseries\small,
   arc=4pt, boxrule=0.8pt
 ]
-  Due Diligence Technique, Microservices, Analyse statique de code, GitHub, Intelligence Artificielle
+  Due diligence technique, microservices, scoring de risque déterministe, analyse statique de code, GitHub, retrieval-augmented generation
 \end{tcolorbox}
 
 \clearpage
@@ -46,15 +46,15 @@ Les résultats obtenus montrent que la plateforme automatise l'ensemble du proce
 \addcontentsline{toc}{chapter}{Abstract}
 \markboth{Abstract}{Abstract}
 
-In a context where software projects are becoming increasingly complex and where investment, acquisition, and integration decisions must be made rapidly, technical due diligence has become an essential process for assessing software quality, security, and maintainability. However, traditional auditing approaches rely heavily on manual code reviews, which are often time-consuming, costly, and highly dependent on the expertise of auditors.
+In a context where software projects are becoming increasingly complex and where investment, acquisition, and integration decisions must be made rapidly, technical due diligence has become an essential process for assessing software quality, security, and maintainability. Yet traditional auditing approaches rely heavily on manual code reviews conducted by expert consultants: according to industry data reported by KPMG, the average cost of due diligence for a technology acquisition starts around \$50,000 and can take several weeks to months to complete. This cost and timeline are often incompatible with the pace at which investment and acquisition decisions need to be made, particularly for early-stage startups and smaller transactions.
 
-This project aims to design and develop Trustify, an intelligent platform that automates technical due diligence by analyzing both public and private GitHub repositories. The solution provides a reliable assessment of source code quality and security risks while automatically generating detailed audit reports.
+This project aims to design and develop Trustify, a platform that automates technical due diligence by analyzing both public and private GitHub repositories, reducing this process from weeks to minutes. The solution combines static analysis (SonarQube, Tree-sitter) with dedicated security scanning (Gitleaks for exposed secrets, Anchore Grype for dependency vulnerabilities) to assess code quality and security risk. A key design choice is that the resulting health score, risk level, and investment recommendation are computed deterministically from raw scan data rather than generated by a language model, ensuring that results are reproducible and auditable; Gemini API is used only downstream, to turn these computed values into a clear, human-readable technical and investor-facing report. Users can further interact with generated reports through a Retrieval-Augmented Generation (RAG) assistant built on Qdrant, allowing natural-language questions with source-cited answers.
 
-The implementation is based on a microservices architecture. The backend was developed with Spring Boot and Python, while Next.js was used for the user interface. Communication between services relies on REST APIs and RabbitMQ. SonarQube performs static code analysis, GitHub OAuth secures access to private repositories, and Gemini API generates intelligent summaries.
+The implementation is based on a microservices architecture, with each service deployed as an independent Docker container to ensure isolation and simplified deployment. The backend was developed with Spring Boot and Python, while Next.js was used for the user interface. Communication between services relies on REST APIs and RabbitMQ for asynchronous processing. GitHub OAuth secures user authentication, while a dedicated GitHub App handles authorized access to private repositories for analysis.
 
-The results show that the platform automates the entire technical audit workflow, from secure repository retrieval to detailed report generation. The adopted architecture offers a modular, scalable, and maintainable solution while significantly reducing the time required to assess software projects.
+The results show that the platform automates the core stages of the technical audit process, from secure repository retrieval to deterministic risk scoring and report generation, at a fraction of the cost and time of a traditional manual audit. The adopted architecture offers a modular, scalable, and maintainable solution suited to further extension.
 
-Future work includes integrating additional analysis tools, improving the RAG system, extending quality metrics, and supporting more source code hosting platforms.
+Future work includes integrating additional analysis tools, extending the RAG assistant's capabilities, adding new quality and security metrics, and supporting other source code hosting platforms.
 
 \vspace{0.8em}
 \begin{tcolorbox}[
@@ -62,7 +62,7 @@ Future work includes integrating additional analysis tools, improving the RAG sy
   title={\textbf{Keywords}}, fonttitle=\bfseries\small,
   arc=4pt, boxrule=0.8pt
 ]
-  Technical due diligence, microservices, static code analysis, GitHub, artificial intelligence
+  Technical due diligence, microservices, deterministic risk scoring, static code analysis, GitHub, retrieval-augmented generation
 \end{tcolorbox}
 \end{otherlanguage}
 
@@ -74,15 +74,13 @@ Future work includes integrating additional analysis tools, improving the RAG sy
 
 \begin{RTL}
 \arabicfont
-في ظل التطور المتسارع للمشاريع البرمجية وتزايد تعقيدها، أصبحت عملية التدقيق التقني خطوة أساسية لتقييم جودة البرمجيات ومستوى أمانها وقابليتها للصيانة، خاصةً عند اتخاذ قرارات الاستثمار أو الاستحواذ أو دمج الأنظمة. غير أن أساليب التدقيق التقليدية تعتمد في الغالب على المراجعة اليدوية للشيفرة المصدرية، مما يجعلها عملية تستغرق وقتًا طويلًا وتتطلب خبرة تقنية عالية.
+في ظل التعقيد المتزايد للمشاريع البرمجية، وضرورة اتخاذ قرارات الاستثمار أو الاستحواذ أو الدمج بسرعة، أصبحت عملية التدقيق التقني (technical due diligence) خطوة أساسية لتقييم جودة البرمجيات وأمانها وقابليتها للصيانة. ومع ذلك، تعتمد أساليب التدقيق التقليدية بشكل كبير على المراجعة اليدوية للشيفرة المصدرية من قبل مستشارين خبراء؛ ووفقًا لبيانات قطاعية صادرة عن شركة KPMG، فإن متوسط تكلفة التدقيق التقني لعملية استحواذ تقنية يبدأ من حوالي 50,000 دولار وقد يستغرق عدة أسابيع أو حتى أشهر. هذا المستوى من التكلفة والوقت غالبًا ما يتعارض مع الوتيرة السريعة التي تتطلبها قرارات الاستثمار والاستحواذ، لا سيما بالنسبة للشركات الناشئة في مراحلها الأولى والصفقات الصغيرة.
 
-يهدف هذا المشروع إلى تصميم وتطوير منصة ذكية لأتمتة عملية التدقيق التقني من خلال تحليل مستودعات الشيفرة المصدرية العامة والخاصة. وتوفر المنصة تقييماً شاملاً لجودة الشيفرة والمخاطر الأمنية، مع إنشاء تقارير تدقيق مفصلة تساعد الشركات والمستثمرين وفرق التطوير على اتخاذ قرارات أكثر دقة وفعالية.
+يهدف هذا المشروع إلى تصميم وتطوير منصة Trustify، وهي منصة تعمل على أتمتة عملية التدقيق التقني من خلال تحليل مستودعات GitHub العامة والخاصة، مما يقلص مدة هذه العملية من أسابيع إلى دقائق معدودة. تجمع المنصة بين التحليل الساكن للشيفرة المصدرية (SonarQube وTree-sitter) وأدوات الفحص الأمني المتخصصة (Gitleaks لاكتشاف الأسرار المكشوفة، وAnchore Grype لتحديد الثغرات في التبعيات البرمجية) لتقييم جودة الشيفرة والمخاطر الأمنية. ومن أهم الخيارات التصميمية أن مؤشر الصحة (health score) ومستوى الخطورة وتوصية الاستثمار الناتجة يتم حسابها بطريقة حتمية (deterministic) انطلاقًا من بيانات الفحص الخام، بدلاً من توليدها بواسطة نموذج لغوي، مما يضمن الحصول على نتائج قابلة للتكرار والتدقيق؛ ولا تتدخل واجهة برمجة تطبيقات Gemini API إلا في مرحلة لاحقة، لتحويل هذه القيم المحسوبة إلى تقرير تقني واستثماري واضح وسهل القراءة. كما يمكن للمستخدمين التفاعل مع التقارير المنشأة عبر مساعد ذكي يعتمد على تقنية الاسترجاع المعزز بالتوليد (RAG) مبني على Qdrant، مما يتيح طرح أسئلة بلغة طبيعية والحصول على إجابات مدعومة بمصادرها.
 
-تعتمد المنصة على معمارية حديثة وقابلة للتوسع، تتيح تنفيذ عمليات التحليل بشكل آلي ومنظم، كما توفر نظامًا ذكيًا يعتمد على تقنية الاسترجاع المعزز بالتوليد (RAG)، مما يسمح للمستخدم بالتفاعل مع تقارير التدقيق وطرح الأسئلة المتعلقة بها والحصول على إجابات دقيقة تستند إلى محتوى التقارير نفسها.
+يعتمد التنفيذ على معمارية الخدمات المصغرة (microservices)، حيث تُنشر كل خدمة كحاوية Docker مستقلة لضمان العزل وتبسيط عملية النشر. تم تطوير الواجهة الخلفية باستخدام Spring Boot وPython، بينما اسُتخدم Next.js لتطوير واجهة المستخدم. يعتمد التواصل بين الخدمات على واجهات برمجة التطبيقات REST APIs وRabbitMQ للمعالجة غير المتزامنة. يضمن GitHub OAuth مصادقة المستخدمين بشكل آمن، في حين تتولى GitHub App مخصصة إدارة الوصول المصرح به إلى المستودعات الخاصة لأغراض التحليل.
 
-أظهرت النتائج قدرة المنصة على أتمتة دورة التدقيق التقني بالكامل، بدءًا من تحليل المستودعات وصولًا إلى إنشاء تقارير تدقيق شاملة، مع توفير مساعد ذكي يسهل فهم نتائج التحليل واستخلاص المعلومات المهمة منها. كما تتميز المنصة بالمرونة وسهولة التطوير والصيانة، وقد تم نشرها لتكون جاهزة للاستخدام، مع تقليل ملحوظ في الوقت والجهد اللازمين لإجراء عمليات التدقيق مقارنةً بالأساليب التقليدية.
-
-وفي المستقبل، يمكن تطوير المنصة من خلال دمج أدوات تحليل إضافية، وتحسين قدرات نظام الاسترجاع المعزز بالتوليد، وإضافة مؤشرات جديدة لتقييم جودة وأمن البرمجيات, بالإضافة إلى دعم منصات أخرى لاستضافة الشيفرة المصدرية وتعزيز قابلية التوسع والأداء.
+أظهرت النتائج أن المنصة تعمل على أتمتة المراحل الأساسية لعملية التدقيق التقني، بدءًا من الاسترجاع الآمن للمستودع وصولًا إلى الحساب الحتمي للمخاطر وإنشاء التقرير، بجزء بسيط من تكلفة ووقت التدقيق اليدوي التقليدي. توفر المعمارية المعتمدة حلًا معياريًا، قابلًا للتوسع وسهل الصيانة، يتيح إمكانية التطوير المستقبلي. وتشمل الآفاق المستقبلية دمج أدوات تحليل إضافية، وتحسين قدرات المساعد RAG، وإضافة مؤشرات جديدة لتقييم الجودة والأمان، بالإضافة إلى دعم منصات أخرى لاستضافة الشيفرة المصدرية.
 
 \vspace{0.8em}
 \begin{tcolorbox}[
@@ -90,7 +88,7 @@ Future work includes integrating additional analysis tools, improving the RAG sy
   title={\textbf{الكلمات المفتاحية}}, fonttitle=\bfseries\small,
   arc=4pt, boxrule=0.8pt
 ]
-  التدقيق التقني، جودة البرمجيات، أمن البرمجيات، الخدمات المصغرة، الاسترجاع المعزز بالتوليد، الذكاء الاصطناعي
+  التدقيق التقني، الخدمات المصغرة، تقييم المخاطر الحتمي، التحليل الساكن للشيفرة، GitHub، الاسترجاع المعزز بالتوليد (retrieval-augmented generation)
 \end{tcolorbox}
 \end{RTL}
 \clearpage

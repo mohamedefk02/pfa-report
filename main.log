@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.7.4)  5 JUL 2026 13:02
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.7.4)  5 JUL 2026 18:11
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2064,10 +2064,10 @@ Overfull \hbox (16.08315pt too wide) in paragraph at lines 194--198
 ] [2
 
 
-] [3
+] [3] [4
 
 
-]
+] [5]
 LaTeX Font Info:    Font shape `TU/Arial(0)/bx/n' in size <24.88> not available
 
 (Font)              Font shape `TU/Arial(0)/b/n' tried instead on input line 71
@@ -2081,30 +2081,31 @@ Package microtype Info: Loading generic protrusion settings for font family
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\arabicfont' on input line 72.
 
-[4
+[6
 
 
-]) (toc_lists.tex (main.toc
+] [7]) (toc_lists.tex (main.toc
 LaTeX Font Info:    Font shape `TU/Arial(0)/bx/n' in size <12> not available
 (Font)              Font shape `TU/Arial(0)/b/n' tried instead on input line 7.
 
- [5
+ [8
 
-] [6])
+] [9])
 \tf@toc=\write6
 \openout6 = `main.toc'.
 
- [7] (main.lof)
+ [10] (main.lof)
 \tf@lof=\write7
 \openout7 = `main.lof'.
 
- [8
+ [11
 
 ] (main.lot)
 \tf@lot=\write8
 \openout8 = `main.lot'.
 
- [9
+
+[12
 
 ])
 Overfull \hbox (0.93092pt too wide) in paragraph at lines 33--340
@@ -2272,9 +2273,9 @@ File: images/image14.png Graphic file (type bmp)
 <images/image14.png>
 File: images/image15.png Graphic file (type bmp)
 <images/image15.png>
+ [23]
 File: images/image16.png Graphic file (type bmp)
 <images/image16.png>
- [23]
 File: images/image17.png Graphic file (type bmp)
 <images/image17.png>
 File: images/image18.png Graphic file (type bmp)
@@ -2286,87 +2287,104 @@ File: images/image20.png Graphic file (type bmp)
 File: images/image21.png Graphic file (type bmp)
 <images/image21.png>
 
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
+[24]
+Underfull \hbox (badness 4328) in paragraph at lines 339--339
 [][]|\TU/lmr/m/n/12 Node.js (Express),[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
+Underfull \hbox (badness 10000) in paragraph at lines 339--339
 []\TU/lmr/m/n/12 ASP.NET Core,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
-[][]|\TU/lmr/m/n/12 MySQL, MariaDB,[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
+Underfull \hbox (badness 10000) in paragraph at lines 345--345
 [][]|\TU/lmr/m/n/12 Apache Kafka,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
+Underfull \hbox (badness 10000) in paragraph at lines 345--345
 []\TU/lmr/m/n/12 ActiveMQ, Redis[]
  []
 
 
-Underfull \hbox (badness 7151) in paragraph at lines 343--343
-[][]|\TU/lmr/m/n/12 Machines virtuelles,[]
+Underfull \hbox (badness 1648) in paragraph at lines 345--346
+[][]|\TU/lmr/m/n/12 Utilisé pour assurer une communication[]
  []
 
 
-Underfull \hbox (badness 1107) in paragraph at lines 343--343
-[]\TU/lmr/m/n/12 garantir un environnement d’exécution[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
+Underfull \hbox (badness 10000) in paragraph at lines 349--349
 [][]|\TU/lmr/m/n/12 Codacy, PMD,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
+Underfull \hbox (badness 10000) in paragraph at lines 351--351
 [][]|\TU/lmr/m/n/12 OpenAI GPT,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 343--343
+Underfull \hbox (badness 10000) in paragraph at lines 353--353
 [][]|\TU/lmr/bx/n/12 GitHub[]
  []
 
 
-Underfull \hbox (badness 4013) in paragraph at lines 343--343
-[]\TU/lmr/m/n/12 sique, Auth0, Key-[]
+Underfull \hbox (badness 10000) in paragraph at lines 353--353
+[][]|\TU/lmr/m/n/12 Authentification[]
  []
 
-[24]
-Overfull \vbox (14.38806pt too high) has occurred while \output is active []
 
+Underfull \hbox (badness 10000) in paragraph at lines 353--353
+[]\TU/lmr/m/n/12 classique, Auth0,[]
+ []
+
+
+Underfull \hbox (badness 1603) in paragraph at lines 355--355
+[][]|\TU/lmr/m/n/12 TruffleHog, detect-[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
+[][]|\TU/lmr/bx/n/12 Anchore[]
+ []
 
 [25]
 File: images/image22.png Graphic file (type bmp)
 <images/image22.png>
+ [26]
 File: images/image23.png Graphic file (type bmp)
 <images/image23.png>
- [26]
 File: images/image24.png Graphic file (type bmp)
 <images/image24.png>
  [27] [28]) (chapter3.tex
 Chapitre 3.
 
-Overfull \hbox (6.0506pt too wide) in paragraph at lines 40--40
-[][]|[]| []
+Underfull \hbox (badness 5622) in paragraph at lines 32--32
+[][]|\TU/lmr/bx/n/12 Spring Cloud Gate-[]
  []
 
 
-Underfull \hbox (badness 2894) in paragraph at lines 40--40
-[][]|\TU/lmr/m/n/12 Messagerie asynchrone entre ser-[]
+Underfull \hbox (badness 10000) in paragraph at lines 48--48
+[][]|\TU/lmr/m/n/12 3-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 40--40
+Underfull \hbox (badness 10000) in paragraph at lines 52--53
 [][]|\TU/lmr/m/n/12 Base vectorielle pour la re-[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 60--61
+[][]|\TU/lmr/m/n/12 Analyse de composition logicielle[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 64--64
+[][]|\TU/lmr/bx/n/12 Sentence-[]
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 64--65
+[][]|\TU/lmr/m/n/12 Génération d’embeddings pour l’in-[]
  []
 
 [29
@@ -2374,17 +2392,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 40--40
 
 ] [30] [31
 
-]
-Underfull \hbox (badness 10000) in paragraph at lines 115--115
-[][]|\TU/lmr/m/n/12 Consultation de l’état[]
+] [32]
+Underfull \hbox (badness 1803) in paragraph at lines 143--143
+[]\TU/lmr/m/n/12 (email/mot de passe avec un[]
  []
 
-
-Underfull \hbox (badness 5331) in paragraph at lines 115--115
-[]\TU/lmr/m/n/12 d’avancement d’une ana-[]
- []
-
-[32] [33] [34] [35] [36]) (chapter4.tex
+[33] [34] [35] [36] [37] [38] [39]) (chapter4.tex
 Chapitre 4.
 File: images/image25.png Graphic file (type bmp)
 <images/image25.png>
@@ -2393,7 +2406,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 25.
 See the caption package documentation for explanation.
 
-[37
+[40
 
 
 ]
@@ -2405,7 +2418,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 38.
 See the caption package documentation for explanation.
 
-[38]
+[41]
 File: images/image27.png Graphic file (type bmp)
 <images/image27.png>
 
@@ -2420,7 +2433,7 @@ File: images/image29.png Graphic file (type bmp)
 <images/image29.png>
 File: images/image30.png Graphic file (type bmp)
 <images/image30.png>
-[39]
+[42]
 File: images/image31.png Graphic file (type bmp)
 <images/image31.png>
 
@@ -2436,7 +2449,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 104.
 See the caption package documentation for explanation.
 
-[40]
+[43]
 File: images/image33.png Graphic file (type bmp)
 <images/image33.png>
 
@@ -2452,7 +2465,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 131.
 See the caption package documentation for explanation.
 
-[41]
+[44]
 File: images/image35.png Graphic file (type bmp)
 <images/image35.png>
 
@@ -2468,23 +2481,23 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 157.
 See the caption package documentation for explanation.
 
-[42]
+[45]
 File: images/workflow.png Graphic file (type bmp)
 <images/workflow.png>
- [43] [44]
+ [46] [47]
 File: images/unit_test.jpeg Graphic file (type bmp)
 <images/unit_test.jpeg>
- [45
+ [48
 
 ]
 File: images/public.jpeg Graphic file (type bmp)
 <images/public.jpeg>
 File: images/private.jpeg Graphic file (type bmp)
 <images/private.jpeg>
- [46]
+ [49]
 File: images/scan_no_auth.jpeg Graphic file (type bmp)
 <images/scan_no_auth.jpeg>
- [47] [48]) (conclusion.tex [49
+ [50] [51]) (conclusion.tex [52
 
 
 ]) (references.tex
@@ -2500,7 +2513,7 @@ Overfull \hbox (0.24521pt too wide) in paragraph at lines 6--6
 tion ». adresse : [][][]$[][][][][] [] [] [] [][][][][][][][][][] []$[][]
  []
 
-) [50
+) [53
 
 
 ] (main.aux)
@@ -2512,19 +2525,22 @@ L3 programming layer <2025-12-24>
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 6C04CAF5361B8DD06EEC7181942E8EBC;14120.
+(rerunfilecheck)             Checksum: 1AED9A51FBD735363BBA1ED845726997;14552.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 52002 strings out of 402987
- 1097313 string characters out of 5449146
- 2197918 words of memory out of 5000000
- 79794 multiletter control sequences out of 15000+600000
+ 52008 strings out of 402987
+ 1097427 string characters out of 5449146
+ 2199448 words of memory out of 5000000
+ 79800 multiletter control sequences out of 15000+600000
  653344 words of font info for 107 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  84i,15n,94p,1287b,6095s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (60 pages).
+Output written on main.pdf (66 pages).

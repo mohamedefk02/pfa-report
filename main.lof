@@ -11,25 +11,25 @@
 \contentsline {figure}{\numberline {6}{\ignorespaces Diagramme d'activité d'inscription}}{19}{figure.caption.16}%
 \contentsline {figure}{\numberline {7}{\ignorespaces Diagramme d'activité d'analyse de dépôt}}{20}{figure.caption.17}%
 \contentsline {figure}{\numberline {8}{\ignorespaces Architecture globale de Trustify}}{21}{figure.caption.18}%
-\contentsline {figure}{\numberline {9}{\ignorespaces Tableau Trello utilisé pour le suivi de l'avancement du projet}}{26}{figure.caption.20}%
-\contentsline {figure}{\numberline {10}{\ignorespaces Organisation du projet sur Trello}}{27}{figure.caption.21}%
-\contentsline {figure}{\numberline {11}{\ignorespaces Diagramme de Gantt illustrant le planning de réalisation du projet Trustify}}{27}{figure.caption.22}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Tableau Trello utilisé pour le suivi de l'avancement du projet}}{27}{figure.caption.19}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Organisation du projet sur Trello}}{27}{figure.caption.20}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Diagramme de Gantt illustrant le planning de réalisation du projet Trustify}}{28}{figure.caption.21}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {12}{\ignorespaces Page de connexion}}{38}{figure.4.12}%
-\contentsline {figure}{\numberline {13}{\ignorespaces Page d'inscription}}{38}{figure.4.13}%
-\contentsline {figure}{\numberline {14}{\ignorespaces Page de tableau de bord}}{39}{figure.4.14}%
-\contentsline {figure}{\numberline {15}{\ignorespaces Notifications}}{39}{figure.caption.46}%
-\contentsline {figure}{\numberline {16}{\ignorespaces Paramètres}}{39}{figure.caption.46}%
-\contentsline {figure}{\numberline {17}{\ignorespaces Profile}}{40}{figure.caption.47}%
-\contentsline {figure}{\numberline {18}{\ignorespaces Page d'analyse d'un dépôt GitHub public}}{40}{figure.4.18}%
-\contentsline {figure}{\numberline {19}{\ignorespaces Page d'analyse d'un dépôt GitHub privé}}{41}{figure.4.19}%
-\contentsline {figure}{\numberline {20}{\ignorespaces Page de liste des rapports}}{41}{figure.4.20}%
-\contentsline {figure}{\numberline {21}{\ignorespaces Page de détail d'un rapport}}{42}{figure.4.21}%
-\contentsline {figure}{\numberline {22}{\ignorespaces Page de l'assistant intelligent}}{42}{figure.4.22}%
-\contentsline {figure}{\numberline {23}{\ignorespaces Page de documentation}}{43}{figure.4.23}%
-\contentsline {figure}{\numberline {24}{\ignorespaces Parcours utilisateur de la plateforme}}{44}{figure.caption.55}%
-\contentsline {figure}{\numberline {25}{\ignorespaces Exécution réussie des tests automatisés dans report-service via Maven}}{46}{figure.caption.56}%
-\contentsline {figure}{\numberline {26}{\ignorespaces Test de l'API d'analyse d'un dépôt public sur Postman}}{46}{figure.caption.57}%
-\contentsline {figure}{\numberline {27}{\ignorespaces Test de l'API d'analyse d'un dépôt privé sur Postman}}{47}{figure.caption.58}%
-\contentsline {figure}{\numberline {28}{\ignorespaces Test de l'API d'analyse sans authentification sur Postman}}{47}{figure.caption.59}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Page de connexion}}{41}{figure.4.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Page d'inscription}}{41}{figure.4.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Page de tableau de bord}}{42}{figure.4.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Notifications}}{42}{figure.caption.44}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Paramètres}}{42}{figure.caption.44}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Profile}}{43}{figure.caption.45}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Page d'analyse d'un dépôt GitHub public}}{43}{figure.4.18}%
+\contentsline {figure}{\numberline {19}{\ignorespaces Page d'analyse d'un dépôt GitHub privé}}{44}{figure.4.19}%
+\contentsline {figure}{\numberline {20}{\ignorespaces Page de liste des rapports}}{44}{figure.4.20}%
+\contentsline {figure}{\numberline {21}{\ignorespaces Page de détail d'un rapport}}{45}{figure.4.21}%
+\contentsline {figure}{\numberline {22}{\ignorespaces Page de l'assistant intelligent}}{45}{figure.4.22}%
+\contentsline {figure}{\numberline {23}{\ignorespaces Page de documentation}}{46}{figure.4.23}%
+\contentsline {figure}{\numberline {24}{\ignorespaces Parcours utilisateur de la plateforme}}{47}{figure.caption.53}%
+\contentsline {figure}{\numberline {25}{\ignorespaces Exécution réussie des tests automatisés dans report-service via Maven}}{49}{figure.caption.54}%
+\contentsline {figure}{\numberline {26}{\ignorespaces Test de l'API d'analyse d'un dépôt public sur Postman}}{49}{figure.caption.55}%
+\contentsline {figure}{\numberline {27}{\ignorespaces Test de l'API d'analyse d'un dépôt privé sur Postman}}{50}{figure.caption.56}%
+\contentsline {figure}{\numberline {28}{\ignorespaces Test de l'API d'analyse sans authentification sur Postman}}{50}{figure.caption.57}%

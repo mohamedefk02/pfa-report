@@ -18,7 +18,7 @@ Les spécifications fonctionnelles décrivent les différentes fonctionnalités 
 La plateforme doit permettre aux utilisateurs de s'authentifier de manière sécurisée à l'aide de leur compte GitHub. Une fois connectés, ils peuvent accéder à leur espace personnel, consulter l'historique de leurs analyses et gérer les rapports générés. Le système doit également assurer la protection des données personnelles ainsi que des informations d'authentification.
 
 \begin{itemize}[leftmargin=1.8em, itemsep=3pt]
-  \item Authentification via GitHub App Auth.
+  \item Authentification via GitHub OAuth ou par email/mot de passe avec un email de confirmation.
   \item Gestion de la session utilisateur.
   \item Consultation de l'historique des analyses.
   \item Accès aux rapports générés.
@@ -64,10 +64,10 @@ En complément de l'analyse de la qualité, la plateforme réalise une évaluati
 
 \subsection{Génération et consultation des rapports}
 
-À l'issue des analyses, la plateforme génère automatiquement un rapport d'audit technique regroupant l'ensemble des résultats obtenus. Les rapports sont enregistrés afin de pouvoir être consultés ultérieurement par l'utilisateur.
+À l'issue des analyses, la plateforme génère automatiquement deux versions du rapport : un rapport technique détaillé destiné aux équipes de développement, et un rapport orienté investisseur, synthétisé via Gemini API, mettant en avant le niveau de risque global et une recommandation d'investissement. Les deux versions sont enregistrées afin de pouvoir être consultées ultérieurement par l'utilisateur.
 
 \begin{itemize}[leftmargin=1.8em, itemsep=3pt]
-  \item Génération automatique d'un rapport d'audit.
+  \item Génération automatique d'un rapport technique et d'un rapport investisseur.
   \item Présentation structurée des résultats.
   \item Consultation des rapports depuis l'interface web.
   \item Conservation de l'historique des rapports générés.
@@ -260,9 +260,9 @@ La figure ci-dessus présente l'architecture logicielle de la plateforme Trustif
   \item API Gateway : point d'entrée unique des requêtes, il assure le routage vers les microservices appropriés ainsi que l'authentification et le contrôle d'accès.
   \item Ingestion Service : récupère les dépôts GitHub sélectionnés, les clone dans un volume Docker sécurisé et déclenche les analyses via RabbitMQ.
   \item RabbitMQ : assure la communication asynchrone entre les microservices en orchestrant les différentes étapes du pipeline de traitement.
-  \item Code Quality Service : analyse la qualité du code source en s'appuyant sur SonarQube afin d'évaluer les bugs, les vulnérabilités, les duplications, les code smells et la complexité.
-  \item Security Service : réalise les analyses de sécurité afin de détecter les vulnérabilités, les secrets exposés et les risques présents dans le dépôt.
-  \item Report Synthesis Service : agrège les résultats des différents services d'analyse, génère le rapport final de due diligence et le stocke dans Cloudflare R2.
+  \item Code Quality Service : Analyse la qualité du code source en combinant un parsing syntaxique local (AST via Tree-sitter) pour cibler précisément la structure (complexité cyclomatique if/else > 10, imbrications des boucles > 3 niveaux, fonctions > 50 lignes), et SonarQube pour extraire les métriques globales (taux de duplication, complexité cognitive, couverture de tests, et bugs du code source).
+  \item Security Service : Réalise les analyses de sécurité en s'appuyant sur Gitleaks pour détecter les secrets exposés (clés API, tokens, mots de passe) dans le code et l'historique Git, et sur Anchore Grype pour identifier les vulnérabilités (CVE) des dépendances et leurs scores de sévérité.
+  \item Report Service : agrège les résultats des différents services d'analyse, génère le rapport final de due diligence et le stocke dans Cloudflare R2.
   \item RAG Service : permet aux utilisateurs d'interroger les rapports générés en utilisant un système de génération augmentée par récupération (RAG) basé sur une base vectorielle.
   \item Qdrant (Vector Database) : stocke les représentations vectorielles des rapports afin de permettre une recherche sémantique efficace.
   \item PostgreSQL : conserve les données de la plateforme, notamment les utilisateurs, les dépôts, les analyses, les conversations RAG et les rapports.
@@ -273,7 +273,7 @@ La figure ci-dessus présente l'architecture logicielle de la plateforme Trustif
 
 \subsection{Flux de données}
 
-Le processus d'analyse débute lorsqu'un utilisateur authentifié sélectionne un dépôt GitHub depuis l'interface de la plateforme. La requête est transmise à l'API Gateway, qui la redirige vers l'Ingestion Service. Celui-ci clone le dépôt dans un environnement Docker sécurisé puis publie un message dans RabbitMQ afin de lancer les analyses. Les services d'analyse de qualité et de sécurité exécutent leurs traitements en parallèle avant de transmettre leurs résultats au Report Synthesis Service. Ce dernier centralise les informations, génère le rapport final, l'enregistre dans Cloudflare R2 et sauvegarde ses métadonnées dans PostgreSQL. Une notification est ensuite envoyée à l'utilisateur, qui peut consulter le rapport ou interagir avec celui-ci grâce à l'assistant intelligent RAG.
+Le processus d'analyse débute lorsqu'un utilisateur authentifié sélectionne un dépôt GitHub depuis l'interface de la plateforme. La requête est transmise à l'API Gateway, qui la redirige vers l'Ingestion Service. Celui-ci clone le dépôt dans un environnement Docker sécurisé puis publie un message dans RabbitMQ afin de lancer les analyses. Les services d'analyse de qualité et de sécurité exécutent leurs traitements en parallèle avant de transmettre leurs résultats au Report Service. Ce dernier centralise les informations, génère le rapport final, l'enregistre dans Cloudflare R2 et sauvegarde ses métadonnées dans PostgreSQL. Une notification est ensuite envoyée à l'utilisateur, qui peut consulter le rapport ou interagir avec celui-ci grâce à l'assistant intelligent RAG.
 
 \subsection{Liste du flux}
 
@@ -322,28 +322,42 @@ L'architecture de la plateforme Trustify a été conçue afin de garantir la mod
 
 Le Tableau~\ref{tab:tech-choices} présente les principales technologies retenues pour le développement de la plateforme Trustify, ainsi que les alternatives étudiées et les justifications ayant motivé leur sélection.
 
-\begin{table}[H]
-  \centering
-  \renewcommand{\arraystretch}{1.28}
-  \begin{tabularx}{0.97\textwidth}{>{\bfseries\arraybackslash}p{2.5cm}p{3.8cm}X}
-    \toprule
-    \rowcolor{ENIADBlue!12}
-    Technologie & Alternatives & Justification du choix \\
-    \midrule
-    Next.js & Angular, Vue.js & Choisi pour ses excellentes performances, son rendu optimisé, sa facilité d'intégration avec React et son architecture adaptée aux applications web modernes. \\
-    Spring Boot & Node.js (Express), ASP.NET Core, Quarkus & Sélectionné pour développer les microservices grâce à sa robustesse, sa modularité et son intégration avec l'écosystème Java. \\
-    Python & Java, Go, Node.js & Retenu pour les services d'analyse grâce à son riche écosystème de bibliothèques dédiées à l'automatisation et à l'intelligence artificielle. \\
-    PostgreSQL & MySQL, MariaDB, MongoDB & Choisi pour sa fiabilité, sa conformité aux standards SQL et sa gestion avancée des transactions. \\
-    RabbitMQ & Apache Kafka, ActiveMQ, Redis Streams & Utilisé pour assurer une communication asynchrone fiable entre les microservices et améliorer les performances lors de l'exécution des tâches longues. \\
-    Docker & Machines virtuelles, Podman & Adopté pour la conteneurisation des services afin de simplifier le déploiement et garantir un environnement d'exécution homogène. \\
-    SonarQube & Codacy, PMD, Checkstyle & Choisi pour son analyse statique complète du code, sa détection des bugs et des vulnérabilités et sa prise en charge de nombreux langages. \\
-    Gemini API & OpenAI GPT, Claude, Mistral AI & Retenue pour exploiter les modèles de langage afin de générer automatiquement des rapports d'audit clairs et structurés. \\
-    GitHub OAuth & Authentification classique, Auth0, Keycloak & Choisi pour permettre une authentification sécurisée et un accès contrôlé aux dépôts GitHub publics et privés sans gérer directement les identifiants des utilisateurs. \\
-    \bottomrule
-  \end{tabularx}
+\begin{longtable}{>{\bfseries\arraybackslash}p{2.6cm}p{3.5cm}p{7.9cm}}
+  \toprule
+  \rowcolor{ENIADBlue!12}
+  Technologie & Alternatives & Justification du choix \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \bottomrule
   \caption{Justification des choix technologiques de la plateforme Trustify}
   \label{tab:tech-choices}
-\end{table}
+  \endlastfoot
+  Next.js & Angular, Vue.js & Choisi pour ses excellentes performances, son rendu optimisé, sa facilité d'intégration avec React et son architecture adaptée aux applications web modernes. \\
+  \midrule
+  Spring Boot & Node.js (Express), ASP.NET Core, Quarkus & Sélectionné pour développer les microservices grâce à sa robustesse, sa modularité et son intégration avec l'écosystème Java. \\
+  \midrule
+  Python & Java, Go, Node.js & Retenu pour les services d'analyse grâce à son riche écosystème de bibliothèques dédiées à l'automatisation et à l'intelligence artificielle. \\
+  \midrule
+  PostgreSQL & MySQL, MariaDB, MongoDB & Choisi pour sa fiabilité, sa conformité aux standards SQL et sa gestion avancée des transactions. \\
+  \midrule
+  RabbitMQ & Apache Kafka, ActiveMQ, Redis Streams & Utilisé pour assurer une communication asynchrone fiable entre les microservices et améliorer les performances lors de l'exécution des tâches longues. \\
+  \midrule
+  Docker & Machines virtuelles, Podman & Adopté pour la conteneurisation des services afin de simplifier le déploiement et garantir un environnement d'exécution homogène. \\
+  \midrule
+  SonarQube & Codacy, PMD, Checkstyle & Choisi pour son analyse statique complète du code, sa détection des bugs et des vulnérabilités et sa prise en charge de nombreux langages. \\
+  \midrule
+  Gemini API & OpenAI GPT, Claude, Mistral AI & Retenue pour exploiter les modèles de langage afin de générer automatiquement des rapports d'audit clairs et structurés. \\
+  \midrule
+  GitHub OAuth & Authentification classique, Auth0, Keycloak & Choisi pour permettre une authentification sécurisée et un accès contrôlé aux dépôts GitHub publics et privés sans gérer directement les identifiants des utilisateurs. \\
+  \midrule
+  Gitleaks & TruffleHog, detect-secrets & Choisi pour sa rapidité de scan et sa capacité à analyser l'historique Git complet. \\
+  \midrule
+  Anchore Grype & Trivy, Snyk & Retenu pour sa base CVE régulièrement mise à jour et son intégration simple en environnement conteneurisé. \\
+  \midrule
+  Tree-sitter & ESLint par langage, Lizard & Choisi pour son parsing AST multi-langage rapide, offrant un contrôle des seuils indépendant de SonarQube. \\
+\end{longtable}
 
 \section{Gestion du projet}
 \label{sec:gestion-projet}
