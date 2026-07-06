@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.7.4)  5 JUL 2026 18:11
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.7.4)  6 JUL 2026 16:16
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2064,10 +2064,10 @@ Overfull \hbox (16.08315pt too wide) in paragraph at lines 194--198
 ] [2
 
 
-] [3] [4
+] [3
 
 
-] [5]
+]
 LaTeX Font Info:    Font shape `TU/Arial(0)/bx/n' in size <24.88> not available
 
 (Font)              Font shape `TU/Arial(0)/b/n' tried instead on input line 71
@@ -2081,31 +2081,30 @@ Package microtype Info: Loading generic protrusion settings for font family
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\arabicfont' on input line 72.
 
-[6
+[4
 
 
-] [7]) (toc_lists.tex (main.toc
+]) (toc_lists.tex (main.toc
 LaTeX Font Info:    Font shape `TU/Arial(0)/bx/n' in size <12> not available
 (Font)              Font shape `TU/Arial(0)/b/n' tried instead on input line 7.
 
- [8
+ [5
 
-] [9])
+] [6])
 \tf@toc=\write6
 \openout6 = `main.toc'.
 
- [10] (main.lof)
+ [7] (main.lof)
 \tf@lof=\write7
 \openout7 = `main.lof'.
 
- [11
+ [8
 
 ] (main.lot)
 \tf@lot=\write8
 \openout8 = `main.lot'.
 
-
-[12
+ [9
 
 ])
 Overfull \hbox (0.93092pt too wide) in paragraph at lines 33--340
@@ -2123,148 +2122,147 @@ Chapitre 1.
 
 
 ] [4] [5]
-Underfull \hbox (badness 5431) in paragraph at lines 109--109
+Underfull \hbox (badness 5431) in paragraph at lines 113--113
 [][]|\TU/lmr/bx/n/12 Objectif princi-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Revue automa-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\TU/lmr/m/n/12 tique du code[]
  []
 
 
-Underfull \hbox (badness 6876) in paragraph at lines 109--109
+Underfull \hbox (badness 6876) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Renforcement de[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Analyse statique[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Analyse statique[]
  []
 
 
-Underfull \hbox (badness 2035) in paragraph at lines 109--109
+Underfull \hbox (badness 2035) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Analyse de sécu-[]
  []
 
 
-Underfull \hbox (badness 5504) in paragraph at lines 109--109
+Underfull \hbox (badness 5504) in paragraph at lines 113--113
 [][]|\TU/lmr/bx/n/12 Rapports géné-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Rapports tech-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\TU/lmr/m/n/12 niques destinés[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Développeurs et[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Développeurs et[]
  []
 
 
-Underfull \hbox (badness 3919) in paragraph at lines 109--109
+Underfull \hbox (badness 3919) in paragraph at lines 113--113
 []\TU/lmr/m/n/12 équipes de sécu-[]
  []
 
 
-Underfull \hbox (badness 5050) in paragraph at lines 109--109
+Underfull \hbox (badness 5050) in paragraph at lines 113--113
 [][]|\TU/lmr/bx/n/12 Facilité d’inter-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Nécessite des[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\TU/lmr/m/n/12 connaissances[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Nécessite des[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\TU/lmr/m/n/12 connaissances[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Nécessite des[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 []\TU/lmr/m/n/12 connaissances en[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 109--109
+Underfull \hbox (badness 10000) in paragraph at lines 113--113
 [][]|\TU/lmr/m/n/12 Automatisation[]
  []
 
 
 LaTeX Font Warning: Font shape `TU/lmr/bx/sc' undefined
-(Font)              using `TU/lmr/bx/n' instead on input line 110.
+(Font)              using `TU/lmr/bx/n' instead on input line 114.
 
-[6] [7] [8]) (chapter2.tex
+[6] [7] [8] [9]) (chapter2.tex
 Chapitre 2.
-[9
+[10
 
 
-] [10] [11] [12]
+] [11] [12] [13] [14]
 File: images/image4.png Graphic file (type bmp)
 <images/image4.png>
- [13]
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 File: images/image5.png Graphic file (type bmp)
 <images/image5.png>
- [14]
+ [15]
 File: images/image6.png Graphic file (type bmp)
 <images/image6.png>
- [15]
+ [16]
 File: images/image7.png Graphic file (type bmp)
 <images/image7.png>
- [16]
+ [17]
 File: images/image8.png Graphic file (type bmp)
 <images/image8.png>
- [17]
+ [18]
 File: images/image9.jpg Graphic file (type bmp)
 <images/image9.jpg>
- [18]
+ [19]
 File: images/image10.jpg Graphic file (type bmp)
 <images/image10.jpg>
- [19] [20]
+ [20] [21]
 File: images/image11.jpg Graphic file (type bmp)
 <images/image11.jpg>
- [21] [22]
+ [22] [23]
 File: images/image12.png Graphic file (type bmp)
 <images/image12.png>
 File: images/image13.png Graphic file (type bmp)
@@ -2273,7 +2271,7 @@ File: images/image14.png Graphic file (type bmp)
 <images/image14.png>
 File: images/image15.png Graphic file (type bmp)
 <images/image15.png>
- [23]
+ [24]
 File: images/image16.png Graphic file (type bmp)
 <images/image16.png>
 File: images/image17.png Graphic file (type bmp)
@@ -2287,217 +2285,227 @@ File: images/image20.png Graphic file (type bmp)
 File: images/image21.png Graphic file (type bmp)
 <images/image21.png>
 
-[24]
-Underfull \hbox (badness 4328) in paragraph at lines 339--339
+[25]
+Underfull \hbox (badness 4328) in paragraph at lines 343--343
 [][]|\TU/lmr/m/n/12 Node.js (Express),[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 339--339
+Underfull \hbox (badness 10000) in paragraph at lines 343--343
 []\TU/lmr/m/n/12 ASP.NET Core,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 345--345
+Underfull \hbox (badness 10000) in paragraph at lines 349--349
 [][]|\TU/lmr/m/n/12 Apache Kafka,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 345--345
+Underfull \hbox (badness 10000) in paragraph at lines 349--349
 []\TU/lmr/m/n/12 ActiveMQ, Redis[]
  []
 
 
-Underfull \hbox (badness 1648) in paragraph at lines 345--346
+Underfull \hbox (badness 1648) in paragraph at lines 349--350
 [][]|\TU/lmr/m/n/12 Utilisé pour assurer une communication[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 349--349
+Underfull \hbox (badness 10000) in paragraph at lines 353--353
 [][]|\TU/lmr/m/n/12 Codacy, PMD,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 351--351
+Underfull \hbox (badness 10000) in paragraph at lines 355--355
 [][]|\TU/lmr/m/n/12 OpenAI GPT,[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 353--353
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 [][]|\TU/lmr/bx/n/12 GitHub[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 353--353
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 [][]|\TU/lmr/m/n/12 Authentification[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 353--353
+Underfull \hbox (badness 10000) in paragraph at lines 357--357
 []\TU/lmr/m/n/12 classique, Auth0,[]
  []
 
 
-Underfull \hbox (badness 1603) in paragraph at lines 355--355
+Underfull \hbox (badness 1603) in paragraph at lines 359--359
 [][]|\TU/lmr/m/n/12 TruffleHog, detect-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 357--357
+Underfull \hbox (badness 10000) in paragraph at lines 361--361
 [][]|\TU/lmr/bx/n/12 Anchore[]
  []
 
-[25]
+[26]
 File: images/image22.png Graphic file (type bmp)
 <images/image22.png>
- [26]
+ [27]
 File: images/image23.png Graphic file (type bmp)
 <images/image23.png>
 File: images/image24.png Graphic file (type bmp)
 <images/image24.png>
- [27] [28]) (chapter3.tex
+ [28] [29]) (chapter3.tex
 Chapitre 3.
 
-Underfull \hbox (badness 5622) in paragraph at lines 32--32
+Underfull \hbox (badness 5622) in paragraph at lines 36--36
 [][]|\TU/lmr/bx/n/12 Spring Cloud Gate-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 48--48
+Underfull \hbox (badness 10000) in paragraph at lines 52--52
 [][]|\TU/lmr/m/n/12 3-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 52--53
+Underfull \hbox (badness 10000) in paragraph at lines 56--57
 [][]|\TU/lmr/m/n/12 Base vectorielle pour la re-[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 60--61
+Underfull \hbox (badness 10000) in paragraph at lines 64--65
 [][]|\TU/lmr/m/n/12 Analyse de composition logicielle[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 64--64
+Underfull \hbox (badness 10000) in paragraph at lines 68--68
 [][]|\TU/lmr/bx/n/12 Sentence-[]
  []
 
 
-Underfull \hbox (badness 3148) in paragraph at lines 64--65
+Underfull \hbox (badness 3148) in paragraph at lines 68--69
 [][]|\TU/lmr/m/n/12 Génération d’embeddings pour l’in-[]
  []
 
-[29
+[30
 
 
-] [30] [31
+] [31] [32] [33
 
-] [32]
-Underfull \hbox (badness 1803) in paragraph at lines 143--143
+] [34]
+Underfull \hbox (badness 1803) in paragraph at lines 147--147
 []\TU/lmr/m/n/12 (email/mot de passe avec un[]
  []
 
-[33] [34] [35] [36] [37] [38] [39]) (chapter4.tex
+[35] [36] [37] [38] [39] [40] [41]
+LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <12> not available
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 283.
+ [42]
+File: images/pipeline.png Graphic file (type bmp)
+<images/pipeline.png>
+ [43] [44]) (chapter4.tex
 Chapitre 4.
+[45
+
+
+] [46]
+File: images/landing.png Graphic file (type bmp)
+<images/landing.png>
 File: images/image25.png Graphic file (type bmp)
 <images/image25.png>
 
+
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 25.
+(caption)                particular \caption on input line 59.
 See the caption package documentation for explanation.
 
-[40
-
-
-]
 File: images/image26.png Graphic file (type bmp)
 <images/image26.png>
 
-
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 38.
+(caption)                particular \caption on input line 72.
 See the caption package documentation for explanation.
 
-[41]
+[47]
 File: images/image27.png Graphic file (type bmp)
 <images/image27.png>
 
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 51.
+(caption)                particular \caption on input line 85.
 See the caption package documentation for explanation.
 
 File: images/image28.png Graphic file (type bmp)
 <images/image28.png>
 File: images/image29.png Graphic file (type bmp)
 <images/image29.png>
+[48]
 File: images/image30.png Graphic file (type bmp)
 <images/image30.png>
-[42]
 File: images/image31.png Graphic file (type bmp)
 <images/image31.png>
 
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 91.
+(caption)                particular \caption on input line 125.
 See the caption package documentation for explanation.
 
+[49]
 File: images/image32.png Graphic file (type bmp)
 <images/image32.png>
 
+
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 104.
+(caption)                particular \caption on input line 138.
 See the caption package documentation for explanation.
 
-[43]
 File: images/image33.png Graphic file (type bmp)
 <images/image33.png>
 
-
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 118.
+(caption)                particular \caption on input line 152.
 See the caption package documentation for explanation.
 
+[50]
 File: images/image34.png Graphic file (type bmp)
 <images/image34.png>
 
+
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 131.
+(caption)                particular \caption on input line 165.
 See the caption package documentation for explanation.
 
-[44]
 File: images/image35.png Graphic file (type bmp)
 <images/image35.png>
 
-
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 144.
+(caption)                particular \caption on input line 178.
 See the caption package documentation for explanation.
 
+[51]
 File: images/image36.png Graphic file (type bmp)
 <images/image36.png>
 
+
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 157.
+(caption)                particular \caption on input line 191.
 See the caption package documentation for explanation.
 
-[45]
+[52]
 File: images/workflow.png Graphic file (type bmp)
 <images/workflow.png>
- [46] [47]
+ [53]
 File: images/unit_test.jpeg Graphic file (type bmp)
 <images/unit_test.jpeg>
- [48
+ [54
 
 ]
 File: images/public.jpeg Graphic file (type bmp)
 <images/public.jpeg>
 File: images/private.jpeg Graphic file (type bmp)
 <images/private.jpeg>
- [49]
+ [55]
 File: images/scan_no_auth.jpeg Graphic file (type bmp)
 <images/scan_no_auth.jpeg>
- [50] [51]) (conclusion.tex [52
+ [56] [57]) (conclusion.tex [58
 
 
 ]) (references.tex
@@ -2513,10 +2521,10 @@ Overfull \hbox (0.24521pt too wide) in paragraph at lines 6--6
 tion ». adresse : [][][]$[][][][][] [] [] [] [][][][][][][][][][] []$[][]
  []
 
-) [53
+[59
 
 
-] (main.aux)
+]) [60] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -2525,22 +2533,19 @@ L3 programming layer <2025-12-24>
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 1AED9A51FBD735363BBA1ED845726997;14552.
+(rerunfilecheck)             Checksum: FA2EBC56C70B20DF534E12F75E2FD764;16508.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 52008 strings out of 402987
- 1097427 string characters out of 5449146
- 2199448 words of memory out of 5000000
- 79800 multiletter control sequences out of 15000+600000
- 653344 words of font info for 107 fonts, out of 8000000 for 9000
+ 52043 strings out of 402987
+ 1098313 string characters out of 5449146
+ 2203004 words of memory out of 5000000
+ 79831 multiletter control sequences out of 15000+600000
+ 653352 words of font info for 108 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  84i,15n,94p,1287b,6095s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (66 pages).
+Output written on main.pdf (70 pages).

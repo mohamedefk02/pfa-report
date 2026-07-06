@@ -19,6 +19,60 @@
 
 \refsection{0}
   \datalist[entry]{none/global//global/global/global}
+    \entry{papermark-cost}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=ae8484a56ca82f9d67a3c34d24a895a2}{%
+           family={{Papermark}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \strng{fullhash}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \strng{fullhashraw}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \strng{bibnamehash}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \strng{authorbibnamehash}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \strng{authornamehash}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \strng{authorfullhash}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \strng{authorfullhashraw}{ae8484a56ca82f9d67a3c34d24a895a2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Software Due Diligence: Cost, Process, and Checklist}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.papermark.com/blog/due-diligence-cost
+      \endverb
+      \verb{url}
+      \verb https://www.papermark.com/blog/due-diligence-cost
+      \endverb
+    \endentry
+    \entry{datarooms-cost}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=e64cc0060721eb895f51cf63eeb416ae}{%
+           family={{DataRooms.org}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{e64cc0060721eb895f51cf63eeb416ae}
+      \strng{fullhash}{e64cc0060721eb895f51cf63eeb416ae}
+      \strng{fullhashraw}{e64cc0060721eb895f51cf63eeb416ae}
+      \strng{bibnamehash}{e64cc0060721eb895f51cf63eeb416ae}
+      \strng{authorbibnamehash}{e64cc0060721eb895f51cf63eeb416ae}
+      \strng{authornamehash}{e64cc0060721eb895f51cf63eeb416ae}
+      \strng{authorfullhash}{e64cc0060721eb895f51cf63eeb416ae}
+      \strng{authorfullhashraw}{e64cc0060721eb895f51cf63eeb416ae}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Due Diligence Costs: A Comprehensive Guide}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://datarooms.org/vdr-blog/due-diligence-costs/
+      \endverb
+      \verb{url}
+      \verb https://datarooms.org/vdr-blog/due-diligence-costs/
+      \endverb
+    \endentry
     \entry{sonarqube-doc}{online}{}{}
       \name{author}{1}{}{%
         {{hash=613a509c0f3517ba4012a7935077b773}{%
@@ -33,8 +87,8 @@
       \strng{authornamehash}{613a509c0f3517ba4012a7935077b773}
       \strng{authorfullhash}{613a509c0f3517ba4012a7935077b773}
       \strng{authorfullhashraw}{613a509c0f3517ba4012a7935077b773}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{SonarQube Documentation}
@@ -59,8 +113,8 @@
       \strng{authornamehash}{f981a67bc1d167ec9fa0656f7ac0f254}
       \strng{authorfullhash}{f981a67bc1d167ec9fa0656f7ac0f254}
       \strng{authorfullhashraw}{f981a67bc1d167ec9fa0656f7ac0f254}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Codacy Documentation}
@@ -86,8 +140,8 @@
       \strng{authorfullhash}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
       \strng{authorfullhashraw}{d3b7c913cd04ebfec0e9ec32cb6fd58c}
       \field{extraname}{1}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{GitHub Advanced Security Documentation}
@@ -112,8 +166,8 @@
       \strng{authornamehash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
       \strng{authorfullhash}{c5fd214cdd0d2b3b4272e73b022ba5c2}
       \strng{authorfullhashraw}{c5fd214cdd0d2b3b4272e73b022ba5c2}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Docker Documentation}
@@ -138,8 +192,8 @@
       \strng{authornamehash}{36423acfb135ffe286ea438eafcb0bc6}
       \strng{authorfullhash}{36423acfb135ffe286ea438eafcb0bc6}
       \strng{authorfullhashraw}{36423acfb135ffe286ea438eafcb0bc6}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{PostgreSQL Documentation}

@@ -4,7 +4,30 @@
 
 \chapter{Présentation et validation de la solution}
 
+\section*{Introduction}
+\phantomsection
+\addcontentsline{toc}{section}{Introduction}
+
 Ce chapitre présente la plateforme développée et met en évidence les principales interfaces de la solution, le parcours utilisateur, les tests réalisés ainsi que les résultats obtenus. Il se termine par une discussion des points forts et des limites de Trustify.
+\section{Déploiement de la plateforme}
+\label{sec:deploiement}
+
+Après la phase d'intégration continue décrite au chapitre précédent, la plateforme Trustify a été déployée sur une instance de calcul hébergée sur Oracle Cloud Infrastructure (OCI). Ce choix a été motivé par la disponibilité d'un niveau gratuit (Always Free tier) offrant des ressources de calcul suffisantes pour héberger l'ensemble des microservices de la plateforme dans un environnement conteneurisé. L'instance de calcul utilisée est une machine virtuelle de forme \texttt{VM.Standard.A1.Flex} (architecture ARM Ampere A1) configurée avec 4 vCPUs, 24~Go de mémoire RAM et 50~Go de stockage SSD, sous le système d'exploitation Ubuntu 22.04 LTS.
+
+\subsection{Flux de déploiement}
+\label{sec:flux-deploiement}
+
+Le déploiement de Trustify repose sur une continuité directe avec le pipeline d'intégration continue présenté à la section~\ref{sec:cicd} du Chapitre 3. Contrairement à l'environnement d'intégration, où les images sont construites et vérifiées localement au sein du pipeline, l'environnement de production s'appuie sur des images pré-construites et publiées sur Docker Hub, ce qui permet de séparer clairement la phase de construction de la phase d'exécution.
+
+Le flux de déploiement se déroule selon les étapes suivantes :
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+  \item \textbf{Construction des images} : à chaque fusion sur la branche \texttt{main}, les images Docker de l'ensemble des microservices (API Gateway, Ingestion Service, Code Quality Service, Security Service, Report Service, Email Service, RAG Service, frontend) sont construites à l'aide de la commande \texttt{docker compose build}.
+  \item \textbf{Publication sur Docker Hub} : une fois construites, les images sont poussées vers Docker Hub, qui joue le rôle de registre central accessible depuis l'instance de production. Chaque image est identifiée par un tag propre à sa version (ex. \texttt{<utilisateur>/trustify-report-service:latest}).
+  \item \textbf{Récupération sur la VM Oracle} : sur l'instance Oracle Cloud, un fichier \texttt{docker-compose.yml} dédié à l'environnement de production référence directement ces images depuis Docker Hub, à l'aide de la directive \texttt{image:}, plutôt qu'une directive \texttt{build:} avec un contexte de build local. Ainsi, la VM n'a pas besoin de disposer du code source ni de reconstruire les images : elle se contente de les télécharger.
+  \item \textbf{Démarrage des services} : l'exécution de \texttt{docker compose pull} récupère les dernières versions des images publiées, puis \texttt{docker compose up -d} démarre l'ensemble des conteneurs (services applicatifs, PostgreSQL, RabbitMQ, Qdrant) de manière orchestrée sur la machine.
+\end{enumerate}
+
+Cette approche présente plusieurs avantages : elle allège considérablement les ressources nécessaires sur la VM de production (aucune compilation n'y est effectuée), elle garantit que les images déployées sont strictement identiques à celles validées lors de l'étape d'intégration du pipeline CI, et elle simplifie les mises à jour futures, qui se résument à un simple \texttt{docker compose pull \&\& docker compose up -d} sur l'instance Oracle.
 
 \section{Présentation de la plateforme}
 \label{sec:presentation-plateforme}
@@ -12,6 +35,17 @@ Ce chapitre présente la plateforme développée et met en évidence les princip
 \subsection{Interface utilisateur}
 
 La plateforme dispose d'une interface web intuitive permettant aux utilisateurs de réaliser l'ensemble du processus d'analyse de code. Elle offre un accès simple aux différentes fonctionnalités, depuis l'authentification jusqu'à la consultation des rapports générés.
+
+\subsubsection{Page d'accueil}
+
+La Figure~\ref{fig:landing-page} présente la page d'accueil de la plateforme Trustify. Elle met en avant une interface moderne permettant aux utilisateurs de lancer une analyse de dépôts GitHub afin d'évaluer la qualité du code, les risques de sécurité et de générer des rapports de due diligence assistés par l'intelligence artificielle. Elle offre également des options de connexion, de création de compte et un aperçu simplifié du processus d'analyse.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{images/landing.png}
+  \caption{Page d'accueil de la plateforme Trustify}
+  \label{fig:landing-page}
+\end{figure}
 
 \subsubsection{Authentification}
 
@@ -250,5 +284,11 @@ L'intégration avec GitHub facilite l'analyse des projets, tandis que l'utilisat
 Malgré ses performances, la plateforme présente certaines limites. Certaines fonctionnalités proposées dans l'interface ne sont pas encore totalement exploitées par le pipeline d'analyse actuel. De plus, son fonctionnement dépend de plusieurs services externes, tels que GitHub, SonarQube, RabbitMQ et les services d'intelligence artificielle, ce qui peut affecter son utilisation en cas d'indisponibilité de ces services.
 
 Par ailleurs, les tests automatisés concernent principalement les services backend, tandis que la validation de l'interface utilisateur repose essentiellement sur des tests manuels. Enfin, l'assistant intelligent nécessite que les rapports aient été préalablement générés et indexés afin de pouvoir fournir des réponses pertinentes.
+
+\section*{Conclusion}
+\phantomsection
+\addcontentsline{toc}{section}{Conclusion}
+
+En conclusion, ce quatrième chapitre a permis de présenter le déploiement et la validation de la plateforme Trustify. À travers les captures d'écran des interfaces web et les tests d'intégration via Postman, nous avons démontré le bon fonctionnement des parcours clés, de l'authentification OAuth à la consultation des rapports et à l'interaction RAG. Les tests automatisés ont permis d'assurer la robustesse du pipeline de traitement. Enfin, la discussion a mis en lumière les atouts de modularité et de gain de temps de notre solution, tout en identifiant ses limites actuelles comme la dépendance vis-à-vis des API externes. Ces éléments posent les bases pour la conclusion générale et les perspectives d'évolution qui clôtureront ce rapport.
 
 \clearpage

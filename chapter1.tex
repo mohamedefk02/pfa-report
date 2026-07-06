@@ -4,6 +4,10 @@
 
 \chapter{Contexte du projet}
 
+\section*{Introduction}
+\phantomsection
+\addcontentsline{toc}{section}{Introduction}
+
 Ce chapitre présente le contexte général du projet ainsi que l'analyse des besoins ayant conduit au développement de la plateforme Trustify. La section \ref{sec:contexte} introduit la due diligence technique et la solution envisagée. La section \ref{sec:problematique} met en évidence les limites des méthodes classiques. La section \ref{sec:existant} compare les principales solutions existantes. Enfin, la section \ref{sec:solution} expose l'approche proposée et ses apports.
 
 \section{Présentation du projet}
@@ -56,7 +60,7 @@ Ensuite, cette approche dépend fortement des compétences et de l'expérience d
 
 Par ailleurs, les audits manuels sont susceptibles de comporter des erreurs ou des omissions, notamment dans le cas de projets volumineux. De plus, ils ne permettent pas une montée en charge efficace, rendant difficile l'analyse simultanée de plusieurs projets.
 
-Enfin, certaines organisations, en particulier les startups ou les petites entreprises, ne disposent pas des ressources humaines ou financières nécessaires pour mener ce type d'analyse de manière régulière.
+Enfin, certaines organisations, en particulier les startups ou les petites entreprises, ne disposent pas des ressources humaines ou financières nécessaires pour mener ce type d'analyse de manière régulière. En effet, le coût d'une due diligence technique traditionnelle pour un investissement de démarrage (Seed/Série A) oscille généralement entre 10~000 et 25~000~\$, tandis que pour les acquisitions de petites entreprises ou les transactions de fusion-acquisition (M\&A) technologiques de petite taille, le budget d'audit commence à partir de 25~000~\$ et peut facilement dépasser 50~000~\$, un seul axe d'analyse financière ou technique pouvant coûter plus de 30~000~\$ \cite{papermark-cost, datarooms-cost}.
 
 \subsection{Contraintes et défis des audits techniques traditionnels}
 
@@ -142,5 +146,11 @@ La plateforme peut être utilisée dans différents contextes professionnels:
 \end{itemize}
 
 Ces cas d'utilisation illustrent la polyvalence de la solution ainsi que sa capacité à répondre à des besoins variés dans le domaine du développement logiciel.
+
+\section*{Conclusion}
+\phantomsection
+\addcontentsline{toc}{section}{Conclusion}
+
+En conclusion, ce premier chapitre a permis de poser le cadre général du projet en introduisant les concepts fondamentaux de la due diligence technique et en exposant les limites des méthodes manuelles classiques en termes de coût, de temps et de subjectivité. L'étude comparative des solutions du marché (SonarQube, Codacy, GitHub Advanced Security) a mis en évidence le besoin d'une solution automatisée et intégrée combinant analyse de qualité et sécurité. La plateforme Trustify répond à cette problématique en proposant une démarche automatisée d'audit logiciel, de la récupération sécurisée à la génération de rapports déterministes. Le chapitre suivant détaillera la conception générale et l'architecture technique de cette solution.
 
 \clearpage

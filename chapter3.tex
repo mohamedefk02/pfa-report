@@ -4,6 +4,10 @@
 
 \chapter{Réalisation et implémentation}
 
+\section*{Introduction}
+\phantomsection
+\addcontentsline{toc}{section}{Introduction}
+
 Après avoir présenté la conception et la modélisation de la plateforme Trustify, ce chapitre est consacré à sa réalisation et à son implémentation. Il décrit les principales étapes de développement de la solution, les technologies mises en œuvre ainsi que les différents composants développés pour répondre aux besoins identifiés.
 
 La section \ref{sec:env-dev} présente l'environnement de développement utilisé pour la réalisation de la plateforme. La section \ref{sec:impl-systeme} décrit l'implémentation du système, en détaillant le backend, le frontend ainsi que les mécanismes de communication entre les différents services. La section \ref{sec:processus-analyse} est consacrée au processus d'analyse automatisée. Enfin, la section \ref{sec:securite-systeme} présente les mécanismes de sécurité mis en place.
@@ -258,6 +262,65 @@ Le tableau suivant récapitule les principaux mécanismes de sécurité intégr�
   \label{tab:securite}
 \end{table}
 
-Au terme de ce chapitre, les différentes étapes de la réalisation et de l'implémentation de la plateforme Trustify ont été présentées. Les principaux mécanismes de sécurité mis en place pour protéger les dépôts privés, les échanges entre les services et les données manipulées par la plateforme ont également été détaillés.
+\section{Intégration continue (CI/CD)}
+\label{sec:cicd}
+
+\subsection{Objectifs du pipeline}
+
+Afin de garantir la qualité, la stabilité et la cohérence du code tout au long du développement de la plateforme Trustify, un pipeline d'intégration continue (CI) a été mis en place à l'aide de GitHub Actions. Ce pipeline s'exécute automatiquement à chaque \texttt{push} ou \texttt{pull request} sur les branches \texttt{main} et \texttt{develop}, et poursuit trois objectifs principaux :
+\begin{itemize}[leftmargin=1.8em, itemsep=3pt]
+  \item automatiser la compilation et la validation des différents services (Java, Python et frontend) afin de détecter rapidement toute erreur de build ;
+  \item vérifier, à travers un environnement d'intégration complet, que l'ensemble des microservices communique correctement une fois déployé ;
+  \item publier automatiquement les images Docker des services vers le registre GitHub Container Registry (GHCR) lorsque le code est fusionné sur la branche \texttt{main}.
+\end{itemize}
+
+Cette approche permet de réduire les risques de régression, d'assurer une détection précoce des erreurs et de fiabiliser le processus de mise en production de la plateforme.
+
+\subsection{Étapes du pipeline}
+
+Le pipeline est structuré en cinq jobs, exécutés selon un enchaînement de dépendances défini par la clé \texttt{needs}, ce qui permet de paralléliser certaines étapes tout en garantissant un ordre logique pour les étapes critiques.
+
+\paragraph{Compilation des services Java (\texttt{build-java})}
+Ce job compile les microservices développés en Java, à savoir l'API Gateway et l'Ingestion Service. Il utilise Java 17 (distribution Temurin) ainsi que Maven, avec un mécanisme de cache basé sur le fichier \texttt{pom.xml} afin d'accélérer les exécutions successives du pipeline. La compilation est réalisée à l'aide de la commande \texttt{./mvnw package -DskipTests}, les tests unitaires étant exécutés séparément.
+
+\paragraph{Compilation des services Python (\texttt{build-python})}
+Ce job installe les dépendances des microservices développés en Python, à savoir le Code Quality Service et le Security Service, à partir de Python 3.12. Un cache pip basé sur les fichiers \texttt{requirements.txt} est également mis en place afin d'optimiser les temps d'exécution.
+
+\paragraph{Compilation du frontend (\texttt{build-frontend})}
+Ce job installe les dépendances et construit l'application Next.js à l'aide de Node.js 20. La commande \texttt{npm run build} permet de valider que l'interface utilisateur compile correctement sans erreur avant toute intégration.
+
+\paragraph{Tests d'intégration (\texttt{integration})}
+Ce job constitue l'étape la plus déterminante du pipeline, car il valide le fonctionnement global du système plutôt que celui de chaque service pris isolément. Il ne démarre qu'une fois les trois jobs précédents terminés avec succès (\texttt{needs: [build-java, build-python, build-frontend]}).
+
+Son déroulement comprend plusieurs étapes :
+\begin{enumerate}[leftmargin=1.8em, itemsep=3pt]
+  \item génération des fichiers de configuration sensibles (\texttt{.env} et clé privée GitHub App) à partir des secrets GitHub Actions ;
+  \item démarrage de l'infrastructure de base (PostgreSQL, RabbitMQ, base de données SonarQube) via Docker Compose, suivi de l'exécution des migrations Flyway ;
+  \item démarrage du serveur SonarQube, nécessaire à l'analyse de la qualité du code ;
+  \item démarrage séquentiel des services applicatifs, en commençant par l'Ingestion Service, puis l'API Gateway, le Code Quality Service et le Security Service ;
+  \item vérification de l'état de l'ensemble des conteneurs (\texttt{docker compose ps}) ainsi que consultation des journaux des services critiques afin de s'assurer de leur bon démarrage.
+\end{enumerate}
+
+Cette étape permet ainsi de détecter en amont d'éventuels problèmes de configuration, de dépendances entre services ou de communication réseau qui ne seraient pas visibles lors d'une simple compilation unitaire.
+
+\paragraph{Construction et publication des images Docker (\texttt{docker-build})}
+Le dernier job ne s'exécute qu'après la réussite du job d'intégration (\texttt{needs: [integration]}). Il authentifie le pipeline auprès de GitHub Container Registry, construit l'ensemble des images Docker définies dans le fichier \texttt{docker-compose.yml}, puis les publie sur le registre. La publication (\texttt{docker compose push}) est conditionnée à l'exécution sur la branche \texttt{main} (\texttt{if: github.ref == 'refs/heads/main'}), afin de garantir que seules les versions validées et fusionnées soient rendues disponibles pour le déploiement.
+
+\subsection{Schéma du pipeline}
+
+La Figure~\ref{fig:ci-pipeline} illustre l'enchaînement des différents jobs du pipeline ainsi que leurs dépendances. Les trois premiers jobs (\texttt{build-java}, \texttt{build-python}, \texttt{build-frontend}) s'exécutent en parallèle, tandis que les jobs \texttt{integration} et \texttt{docker-build} s'exécutent de manière séquentielle, chacun conditionné par la réussite des étapes précédentes.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\textwidth]{images/pipeline.png}
+  \caption{Schéma du pipeline d'intégration continue (CI/CD)}
+  \label{fig:ci-pipeline}
+\end{figure}
+
+\section*{Conclusion}
+\phantomsection
+\addcontentsline{toc}{section}{Conclusion}
+
+Ce troisième chapitre a été consacré aux détails de la réalisation technique de la plateforme Trustify. Nous avons exploré la structure des principaux répertoires des projets backend et frontend, et détaillé l'implémentation de la logique métier (telle que l'API Gateway, l'ingestion des dépôts et le calcul déterministe du score de santé via \texttt{RiskCalculator}). Enfin, nous avons présenté les divers mécanismes de sécurité (GitHub App, JWT, API Gateway, chiffrement) mis en œuvre pour garantir la confidentialité et la robustesse de la plateforme. Le chapitre suivant présentera les tests, la validation et les interfaces utilisateurs finales de l'application.
 
 \clearpage
